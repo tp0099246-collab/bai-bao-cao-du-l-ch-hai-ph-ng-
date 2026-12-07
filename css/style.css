@@ -1,0 +1,940 @@
+/* =====================================================================
+   DU LỊCH HẢI PHÒNG – File CSS dùng chung cho toàn bộ website
+   Bài 2: CSS liên kết ngoài (External style) – mọi trang dùng
+          <link href="css/style.css" rel="stylesheet">
+   Ghi chú: mỗi khối có chú thích "Bài X" để biết kỹ năng thuộc bài nào.
+   ===================================================================== */
+
+/* ---------- Bài 2: HTML selector + thuộc tính định dạng văn bản ---------- */
+body {
+    margin: 0;
+    font-family: 'Be Vietnam Pro', 'Segoe UI', Tahoma, Arial, sans-serif; /* nhiều font, ưu tiên trái -> phải */
+    font-size: 16px;
+    line-height: 1.7;
+    color: #23313a;
+    background-color: #fbf7f1;
+}
+
+/* Bài 2: Nhiều selector cùng một tập CSS */
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    color: #0b3a53;
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+h2 { font-size: 32px; }
+h3 { font-size: 23px; }
+
+p { margin: 0 0 14px; text-align: justify; }   /* căn đều 2 bên */
+
+/* Bài 2: Định dạng liên kết với CSS (trạng thái thường và hover) */
+a {
+    color: #1f7a8c;
+    text-decoration: none;
+}
+a:hover {
+    color: #d7263d;
+    text-decoration: underline;
+}
+
+img { max-width: 100%; }
+
+mark {
+    background-color: #ffe08a;
+    padding: 0 4px;
+}
+
+/* Bài 2: Class selector */
+.container {
+    width: 1140px;
+    max-width: 94%;
+    margin: 0 auto;           /* căn giữa khối */
+}
+
+.clear { clear: both; }
+
+.text-center { text-align: center; }
+
+.small-caps { font-variant: small-caps; letter-spacing: 1px; }
+
+.eyebrow {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;    /* in hoa */
+    letter-spacing: 3px;          /* khoảng cách giữa các ký tự */
+    color: #d7263d;
+    margin-bottom: 6px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #d7263d;
+    color: #fff;
+    font-weight: 700;
+    border-radius: 30px;
+    box-shadow: 0 6px 16px rgba(215, 38, 61, .35);
+}
+.btn:hover {
+    background-color: #b51d31;
+    color: #fff;
+    text-decoration: none;
+}
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid #fff;
+    box-shadow: none;
+    margin-left: 10px;
+}
+
+/* =====================================================================
+   HEADER – Bài 3: Layout <header>
+   ===================================================================== */
+.site-header {
+    background-color: #fff;
+    border-bottom: 1px solid #eadfce;
+}
+.site-header .container {
+    overflow: hidden;         /* chứa các phần tử float bên trong */
+    padding: 12px 0;
+}
+.logo {
+    float: left;
+    color: #0b3a53;
+    white-space: nowrap;      /* không xuống dòng tên website */
+}
+.logo:hover { text-decoration: none; color: #0b3a53; }
+.logo img {
+    float: left;
+    width: 54px;
+    height: 54px;
+    margin-right: 12px;
+}
+.logo strong {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 26px;
+    line-height: 1.2;
+    margin-top: 4px;
+}
+.logo em {
+    font-size: 13px;
+    color: #d7263d;
+}
+.header-contact {
+    float: right;
+    text-align: right;
+    font-size: 14px;
+    margin-top: 6px;
+}
+.header-contact b {
+    display: block;
+    font-size: 20px;
+    color: #d7263d;
+}
+
+/* =====================================================================
+   MENU NGANG + MENU CON – Bài 4: Định vị & thiết kế menu
+   ===================================================================== */
+.main-nav {
+    background-color: #0b3a53;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .15);
+}
+.hmenu {
+    list-style-type: none;    /* bỏ kiểu danh sách */
+    margin: 0 auto;
+    padding: 0;
+}
+.hmenu > li {                 /* Bài 2: selector con trực tiếp ">" */
+    float: left;              /* Bài 4: thả nổi <li> để tạo menu ngang */
+    position: relative;       /* Bài 4: định vị tương đối làm mốc cho menu con */
+}
+.hmenu > li > a {
+    display: block;
+    padding: 15px 20px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+}
+.hmenu > li > a:hover,
+.hmenu > li > a.active {
+    background-color: #d7263d;
+    text-decoration: none;
+}
+/* Menu con: định vị tuyệt đối và ẩn đi */
+.hmenu .sub-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 50;              /* Bài 4: xếp chồng lên trên nội dung */
+    width: 230px;
+    margin: 0;
+    padding: 6px 0;
+    list-style-type: none;
+    background-color: #fff;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .18);
+}
+/* Hiển thị .sub-menu khi đưa chuột lên <li> chứa nó */
+.hmenu li:hover .sub-menu {
+    display: block;
+}
+.sub-menu li a {
+    display: block;
+    padding: 9px 18px;
+    color: #0b3a53;
+    border-left: 4px solid transparent;
+}
+.sub-menu li a:hover {
+    background-color: #fdf0f1;
+    border-left-color: #d7263d;
+    color: #d7263d;
+    text-decoration: none;
+}
+
+/* =====================================================================
+   HERO / BANNER – Bài 4: định vị tuyệt đối theo thẻ chứa
+   ===================================================================== */
+.hero {
+    position: relative;       /* thẻ chứa: khác static */
+    height: 560px;
+    overflow: hidden;
+}
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.hero-overlay {
+    position: absolute;       /* phủ lên toàn bộ ảnh */
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(90deg, rgba(11, 58, 83, .78) 0%, rgba(11, 58, 83, .2) 70%);
+}
+.hero-text {
+    position: absolute;       /* thẻ bị chứa: absolute */
+    left: 6%;
+    top: 22%;
+    width: 560px;
+    max-width: 88%;
+    color: #fff;
+}
+.hero-text h1 {
+    color: #fff;
+    font-size: 58px;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, .5);   /* Bài 2: làm bóng văn bản */
+}
+.hero-text p {
+    font-size: 19px;
+    text-align: left;
+}
+.hero-text .eyebrow { color: #ffd166; }
+
+/* Banner nhỏ cho các trang con – Bài 3: background-image */
+.page-banner {
+    position: relative;
+    height: 280px;
+    background-color: #0b3a53;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.page-banner .hero-overlay { background: rgba(11, 58, 83, .55); }
+.page-banner .banner-text {
+    position: absolute;
+    left: 0; right: 0;
+    bottom: 50px;
+    text-align: center;
+    color: #fff;
+}
+.page-banner h1 {
+    color: #fff;
+    font-size: 48px;
+    margin: 0;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, .55);
+}
+.page-banner p { text-align: center; margin: 0; font-size: 17px; }
+.bg-gioi-thieu { background-image: url(../images/hoa-phuong.jpg); }
+.bg-diem-den   { background-image: url(../images/cat-ba.jpg); }
+.bg-am-thuc    { background-image: url(../images/banh-da-cua.jpg); }
+.bg-thu-vien   { background-image: url(../images/cau-tan-vu.jpg); }
+.bg-dat-tour   { background-image: url(../images/do-son.jpg); }
+.bg-lien-he    { background-image: url(../images/nha-hat-lon.jpg); }
+
+/* Breadcrumb */
+.breadcrumb {
+    font-size: 14px;
+    padding: 14px 0;
+    color: #6b7b84;
+}
+
+/* =====================================================================
+   BỐ CỤC CHÍNH – Bài 3: Box model & Layout (article + aside)
+   ===================================================================== */
+.main {
+    overflow: hidden;         /* chứa các khối float */
+    padding: 40px 0 50px;
+}
+.content {                    /* <article> */
+    float: left;
+    width: 68%;
+}
+.sidebar {                    /* <aside> */
+    float: right;
+    width: 28%;
+}
+.content.full { float: none; width: auto; }
+.content.right { float: right; }
+.sidebar.left  { float: left; }
+
+.section { margin-bottom: 44px; }
+
+/* Bài 3: Box model đầy đủ: width, padding, border, margin, bo góc, bóng */
+.box {
+    background-color: #fff;
+    padding: 22px 24px;
+    margin-bottom: 26px;
+    border: 1px solid #eadfce;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(11, 58, 83, .07);
+}
+.box h3 {
+    font-size: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #d7263d;   /* đường kẻ dưới */
+}
+.box-highlight {
+    background-color: #0b3a53;
+    color: #e6f1f5;
+    border: none;
+}
+.box-highlight h3 { color: #fff; border-bottom-color: #ffd166; }
+.box-highlight a { color: #ffd166; }
+
+/* Bài 2: Selector phân vùng (hậu duệ) – chỉ áp dụng cho ul bên trong .box */
+.box ul {
+    padding-left: 20px;
+    margin: 0;
+}
+.box ul li { margin-bottom: 6px; }
+
+.price-old { color: #8a8a8a; }
+.price-new {
+    font-size: 26px;
+    font-weight: 700;
+    color: #d7263d;
+}
+
+/* =====================================================================
+   THẺ (CARD) ĐIỂM ĐẾN / MÓN ĂN – Bài 3 + Bài 4 + Bài 6 (nth-child)
+   ===================================================================== */
+.cards { overflow: hidden; }
+.card {
+    float: left;
+    width: 30.6%;
+    margin: 0 4% 26px 0;
+    background-color: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(11, 58, 83, .1);
+    transition: transform .25s, box-shadow .25s;
+}
+.card:nth-child(3n) { margin-right: 0; }       /* thẻ thứ 3, 6, 9... */
+.card:nth-child(3n+1) { clear: left; }
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(11, 58, 83, .18);
+}
+.card .thumb {
+    position: relative;       /* Bài 4: làm mốc cho nhãn .badge */
+    height: 170px;
+    overflow: hidden;
+}
+.card .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.badge {
+    position: absolute;       /* Bài 4: định vị tuyệt đối trong thẻ chứa */
+    top: 12px;
+    left: 12px;
+    padding: 3px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    background-color: #d7263d;
+    border-radius: 20px;
+}
+.card-body { padding: 16px 18px 18px; }
+.card-body h3 { font-size: 19px; margin-bottom: 6px; }
+.card-body p { font-size: 14.5px; color: #4b5b64; margin-bottom: 8px; text-align: left; }
+.card-body .more { font-weight: 700; font-size: 14px; }
+
+/* Card 2 cột trong trang rộng */
+.cards.four .card { width: 22%; }
+.cards.four .card:nth-child(3n) { margin-right: 4%; }
+.cards.four .card:nth-child(3n+1) { clear: none; }
+.cards.four .card:nth-child(4n) { margin-right: 0; }
+.cards.four .card:nth-child(4n+1) { clear: left; }
+
+/* =====================================================================
+   DẢI THỐNG KÊ / LÝ DO
+   ===================================================================== */
+.stats {
+    overflow: hidden;
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 20px 0;
+    margin-bottom: 40px;
+    box-shadow: 0 6px 18px rgba(11, 58, 83, .07);
+}
+.stat {
+    float: left;
+    width: 24.8%;             /* 4 x 24.8% + border 1px < 100% */
+    text-align: center;
+    border-right: 1px dashed #e0d5c3;
+}
+.stat:last-child { border-right: none; }     /* Bài 6: last-child */
+.stat b {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 34px;
+    color: #d7263d;
+}
+.stat span { font-size: 14px; color: #4b5b64; }
+
+/* =====================================================================
+   MENU ĐỨNG – Bài 4: thiết kế menu đứng (trang Điểm đến, Ẩm thực)
+   ===================================================================== */
+.vmenu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    border-radius: 14px;                          /* bo góc */
+    box-shadow: 0 6px 18px rgba(11, 58, 83, .1);  /* bóng */
+    overflow: hidden;
+}
+.vmenu li a {
+    display: block;
+    padding: 13px 18px 13px 46px;
+    font-variant: small-caps;                     /* chữ hoa nhỏ */
+    font-size: 17px;
+    color: #a4461e;                               /* màu cam đậm */
+    border-bottom: 1px solid #f0e6d8;             /* đường kẻ dưới */
+    background-image: url(../images/logo.svg);    /* ảnh nền không lặp */
+    background-repeat: no-repeat;
+    background-size: 20px 20px;
+    background-position: 16px center;
+}
+.vmenu li:last-child a { border-bottom: none; }
+.vmenu li a:hover {
+    color: #d7263d;                               /* màu đỏ khi hover */
+    font-weight: bold;                            /* in đậm khi hover */
+    background-color: #fdf0f1;
+    background-size: 24px 24px;                   /* đổi ảnh nền */
+    text-decoration: none;
+}
+.vmenu-title {
+    margin: 0;
+    padding: 14px 18px;
+    color: #fff;
+    background-color: #0b3a53;
+    font-size: 18px;
+}
+.sticky-box { position: sticky; top: 16px; }
+
+/* =====================================================================
+   BÀI VIẾT ĐIỂM ĐẾN – ảnh nằm bên trái văn bản
+   ===================================================================== */
+.place {
+    overflow: hidden;
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 18px rgba(11, 58, 83, .07);
+}
+.place figure {
+    float: left;
+    width: 42%;
+    margin: 0 26px 10px 0;
+    position: relative;
+}
+.place figure img {
+    display: block;
+    border-radius: 12px;
+}
+.place figcaption {
+    font-size: 13px;
+    font-style: italic;
+    color: #6b7b84;
+    margin-top: 6px;
+}
+.place ul { margin-top: 0; }
+.place .meta {
+    font-size: 14px;
+    color: #6b7b84;
+    margin-bottom: 10px;
+}
+
+/* =====================================================================
+   BẢNG – Bài 6: Thiết kế bảng & định dạng bảng với CSS
+   ===================================================================== */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(11, 58, 83, .08);
+    margin-bottom: 30px;
+}
+.table caption {
+    caption-side: top;
+    text-align: left;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #0b3a53;
+    padding-bottom: 10px;
+}
+.table th,
+.table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #efe6d8;
+    vertical-align: middle;
+}
+.table thead th {
+    background-color: #0b3a53;
+    color: #fff;
+    font-weight: 600;
+}
+.table tbody tr:nth-child(2n) { background-color: #fbf6ef; }   /* hàng chẵn */
+.table tbody tr:hover { background-color: #fdf0f1; }
+.table tbody th {
+    background-color: #fff4e3;
+    color: #a4461e;
+    text-align: center;
+}
+.table tfoot td {
+    background-color: #f2ece2;
+    font-size: 14px;
+    font-style: italic;
+    color: #4b5b64;
+}
+.table .price { font-weight: 700; color: #d7263d; white-space: nowrap; }
+/* Bảng tour: mỗi tour là một <tbody> riêng */
+.table.tours tbody:nth-of-type(2n) td { background-color: #fbf6ef; }
+.table.tours tbody tr:nth-child(2n) { background-color: transparent; }
+.table.tours tbody td.tour-name {
+    font-weight: 700;
+    color: #0b3a53;
+}
+
+/* =====================================================================
+   SLIDESHOW – Bài 7: Tạo và nhúng slideshow (kết hợp định vị Bài 4)
+   ===================================================================== */
+.slideshow {
+    position: relative;
+    height: 480px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(11, 58, 83, .22);
+    margin-bottom: 40px;
+    background-color: #0b3a53;
+}
+.slide {
+    display: none;
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+}
+.slide.active { display: block; }
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.slide-caption {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    padding: 50px 30px 22px;
+    color: #fff;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .65));
+}
+.slide-caption h3 { color: #fff; margin: 0; }
+.slide-caption p { margin: 0; }
+.slide-btn {
+    position: absolute;
+    top: 50%;
+    margin-top: -24px;
+    z-index: 5;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, .85);
+    color: #0b3a53;
+    font-size: 22px;
+    cursor: pointer;
+}
+.slide-btn:hover { background-color: #d7263d; color: #fff; }
+.slide-btn.prev { left: 18px; }
+.slide-btn.next { right: 18px; }
+.dots {
+    position: absolute;
+    right: 24px;
+    bottom: 26px;
+    z-index: 5;
+}
+.dot {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    margin-left: 6px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, .5);
+    cursor: pointer;
+}
+.dot.active { background-color: #ffd166; }
+
+/* =====================================================================
+   THƯ VIỆN ẢNH + ĐA PHƯƠNG TIỆN – Bài 6
+   ===================================================================== */
+.gallery { overflow: hidden; }
+.gallery figure {
+    float: left;
+    width: 23%;
+    margin: 0 2.66% 22px 0;
+}
+.gallery figure:nth-child(4n) { margin-right: 0; }
+.gallery figure:nth-child(4n+1) { clear: left; }
+.gallery .frame {
+    height: 160px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+}
+.gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s;
+}
+.gallery figure:hover img { transform: scale(1.12); }
+.gallery figcaption {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.media-row { overflow: hidden; margin-bottom: 30px; }
+.media-col {
+    float: left;
+    width: 48%;
+}
+.media-col + .media-col { float: right; }   /* phần tử liền kề */
+video, iframe { border: 0; border-radius: 12px; display: block; }
+.video-frame {
+    width: 100%;
+    height: 300px;
+    background-color: #000;
+}
+audio { width: 100%; margin-top: 8px; }
+
+/* =====================================================================
+   FORM – Bài 5: Thiết kế form & định dạng form với CSS
+   ===================================================================== */
+.form fieldset {
+    border: 1px solid #e0d5c3;
+    border-radius: 14px;
+    padding: 18px 24px 8px;
+    margin: 0 0 24px;
+    background-color: #fff;
+}
+.form legend {
+    padding: 4px 16px;
+    font-weight: 700;
+    color: #fff;
+    background-color: #0b3a53;
+    border-radius: 20px;
+}
+.form .row {
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+.form .half {
+    float: left;
+    width: 48%;
+}
+.form .half + .half { float: right; }
+.form label.title {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+.form label.title span { color: #d7263d; }   /* dấu * bắt buộc */
+.form input[type=text],
+.form input[type=email],
+.form input[type=tel],
+.form input[type=date],
+.form input[type=number],
+.form input[type=password],
+.form select,
+.form textarea {
+    box-sizing: border-box;   /* để width 100% đã tính cả padding và border */
+    width: 100%;
+    padding: 11px 14px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #23313a;
+    background-color: #fdfbf8;
+    border: 1px solid #d7ccbb;
+    border-radius: 10px;
+}
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+    outline: none;
+    border-color: #1f7a8c;
+    box-shadow: 0 0 0 3px rgba(31, 122, 140, .2);
+    background-color: #fff;
+}
+.form .choice {
+    display: inline-block;
+    margin: 0 22px 6px 0;
+    cursor: pointer;
+}
+.form .hint { font-size: 13px; color: #6b7b84; }
+.form .actions { text-align: center; margin-bottom: 30px; }
+.form button {
+    padding: 13px 34px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.form button[type=submit] { background-color: #d7263d; color: #fff; }
+.form button[type=submit]:hover { background-color: #b51d31; }
+.form button[type=reset] { background-color: #e9e2d6; color: #23313a; margin-left: 10px; }
+.form button img { width: 18px; height: 18px; vertical-align: -3px; margin-right: 6px; }
+.form-success {
+    display: none;
+    padding: 18px 22px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    background-color: #e3f5ec;
+    border: 1px solid #8ccfa9;
+    color: #1d6b43;
+}
+
+/* =====================================================================
+   DANH SÁCH – Bài 4: ul / ol / dl
+   ===================================================================== */
+.timeline {
+    padding-left: 22px;
+}
+.timeline li {
+    margin-bottom: 10px;
+    padding-left: 6px;
+}
+.check-list { list-style-type: square; }
+.check-list ul { list-style-type: circle; }   /* danh sách lồng nhau */
+dl.glossary dt {
+    font-weight: 700;
+    color: #0b3a53;
+    margin-top: 10px;
+}
+dl.glossary dd {
+    margin: 2px 0 0 18px;
+    padding-left: 12px;
+    border-left: 3px solid #ffd166;
+    color: #4b5b64;
+}
+.note {
+    font-size: 13px;
+    color: #6b7b84;
+}
+
+/* =====================================================================
+   TIỆN ÍCH INTERNET – Bài 7
+   ===================================================================== */
+.map-frame {
+    width: 100%;
+    height: 380px;
+    box-shadow: 0 6px 18px rgba(11, 58, 83, .12);
+}
+.social-box { min-height: 40px; }
+
+/* =====================================================================
+   FOOTER – Bài 3: <footer>
+   ===================================================================== */
+.site-footer {
+    clear: both;
+    background-color: #08283a;
+    color: #b9cdd6;
+    font-size: 14.5px;
+    padding-top: 40px;
+}
+.site-footer .container { overflow: hidden; }
+.footer-col {
+    float: left;
+    width: 30%;
+    margin-right: 5%;
+}
+.footer-col:last-child { margin-right: 0; }
+.site-footer h4 {
+    color: #fff;
+    font-size: 18px;
+}
+.site-footer a { color: #b9cdd6; }
+.site-footer a:hover { color: #ffd166; }
+.site-footer ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.site-footer ul li { margin-bottom: 6px; }
+.site-footer address { font-style: normal; }
+.copyright {
+    margin-top: 26px;
+    padding: 16px 0;
+    border-top: 1px solid #1c4357;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* =====================================================================
+   NÚT LÊN ĐẦU TRANG – Bài 4: định vị cố định (position: fixed)
+   ===================================================================== */
+.back-to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 100;
+    width: 46px;
+    height: 46px;
+    line-height: 46px;
+    text-align: center;
+    font-size: 20px;
+    color: #fff;
+    background-color: #d7263d;
+    border-radius: 50%;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, .25);
+}
+.back-to-top:hover {
+    color: #fff;
+    background-color: #0b3a53;
+    text-decoration: none;
+}
+
+/* =====================================================================
+   Bài 8: Kiểm thử trên nhiều thiết bị – giao diện cho màn hình nhỏ
+   ===================================================================== */
+@media (max-width: 860px) {
+    h2 { font-size: 26px; }
+    .header-contact { display: none; }
+    .hmenu > li > a { padding: 12px 12px; font-size: 14px; }
+    .hero { height: 440px; }
+    .hero-text { top: 14%; }
+    .hero-text h1 { font-size: 38px; }
+    .hero-text p { font-size: 16px; }
+    .page-banner h1 { font-size: 34px; }
+    .content, .sidebar, .content.right, .sidebar.left,
+    .media-col, .media-col + .media-col,
+    .form .half, .form .half + .half,
+    .footer-col {
+        float: none;
+        width: auto;
+        margin-right: 0;
+    }
+    .sticky-box { position: static; }
+    .card, .cards.four .card { width: 48%; margin-right: 4%; }
+    .card:nth-child(3n), .cards.four .card:nth-child(4n) { margin-right: 4%; }
+    .card:nth-child(3n+1), .cards.four .card:nth-child(4n+1) { clear: none; }
+    .card:nth-child(2n), .cards.four .card:nth-child(2n) { margin-right: 0; }
+    .card:nth-child(2n+1), .cards.four .card:nth-child(2n+1) { clear: left; }
+    .gallery figure { width: 48%; margin-right: 4%; }
+    .gallery figure:nth-child(4n+1) { clear: none; }
+    .gallery figure:nth-child(2n) { margin-right: 0; }
+    .gallery figure:nth-child(2n+1) { clear: left; }
+    .place figure { float: none; width: auto; margin: 0 0 14px; }
+    .stat { width: 50%; margin-bottom: 14px; border-right: none; }
+    .slideshow { height: 300px; }
+    .table { font-size: 14px; }
+    .table th, .table td { padding: 9px 8px; }
+}
+@media (max-width: 520px) {
+    .card, .cards.four .card { float: none; width: auto; margin-right: 0; }
+    .hmenu > li > a { padding: 10px 9px; font-size: 13px; }
+}
+
+/* =====================================================================
+   BỔ SUNG: Sơ đồ tổ chức, trang Hỏi đáp, Góp ý
+   ===================================================================== */
+.bg-hoi-dap { background-image: url(../images/den-nghe.jpg); }
+.bg-gop-y   { background-image: url(../images/bach-long-vi.jpg); }
+
+/* Sơ đồ tổ chức – Bài 3 (box model, float) + Bài 4 (danh sách lồng nhau) */
+.org { text-align: center; margin: 10px 0 20px; }
+.org-top {
+    display: inline-block;
+    padding: 10px 30px;
+    color: #fff;
+    font-weight: 700;
+    background-color: #0b3a53;
+    border-radius: 10px;
+}
+.org-row {
+    list-style-type: none;
+    overflow: hidden;
+    margin: 18px 0 0;
+    padding: 18px 0 0;
+    border-top: 2px solid #0b3a53;
+}
+.org-row > li {
+    float: left;
+    width: 31.33%;
+    margin: 0 1%;
+    padding: 12px 0;
+    background-color: #fff;
+    border-top: 4px solid #d7263d;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(11, 58, 83, .1);
+}
+.org-row > li b { color: #0b3a53; font-size: 15px; }
+.org-row ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 8px 0 0;
+    font-size: 14px;
+    color: #4b5b64;
+}
+.media-col.box { margin-bottom: 0; box-sizing: border-box; }  /* width 48% đã gồm cả padding */
+
+/* Hỏi đáp */
+.faq-group {
+    background-color: #fff;
+    padding: 22px 26px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(11, 58, 83, .07);
+    margin-bottom: 26px;
+}
+.faq-group h2 { font-size: 24px; }
+dl.faq dt { font-size: 17px; margin-top: 16px; }
+dl.faq dt:first-child { margin-top: 0; }
+
+@media (max-width: 860px) {
+    .org-row > li { float: none; width: auto; margin: 0 0 12px; }
+    .media-col.box { margin-bottom: 16px; }
+}
