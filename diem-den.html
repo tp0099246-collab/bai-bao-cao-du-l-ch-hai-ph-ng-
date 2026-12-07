@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<!-- Bài 1: Cấu trúc trang HTML5 -->
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Các điểm đến nổi bật ở Hải Phòng: Cát Bà, Đồ Sơn, Nhà hát Lớn, cầu Tân Vũ, Bạch Long Vĩ." />
+    <title>Điểm đến | Du lịch Hải Phòng</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet" />
+    <!-- Bài 2: CSS liên kết ngoài (External style) -->
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+<body id="top">
+
+    <!-- ===== Bài 3: Layout – HEADER ===== -->
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <img src="images/logo.svg" alt="Logo Du lịch Hải Phòng" />
+                <strong>Du lịch Hải Phòng</strong>
+                <em>Thành phố Hoa phượng đỏ</em>
+            </a>
+            <div class="header-contact">
+                Hotline tư vấn
+                <b>0123 456 789</b>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <!-- Bài 4: Menu ngang (ul > li thả nổi) + menu con định vị tuyệt đối -->
+            <ul class="hmenu">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                <li>
+                    <a href="diem-den.html" class="active">Điểm đến ▾</a>
+                    <ul class="sub-menu">
+                        <li><a href="diem-den.html#cat-ba">Đảo Cát Bà – Vịnh Lan Hạ</a></li>
+                        <li><a href="diem-den.html#do-son">Bãi biển Đồ Sơn</a></li>
+                        <li><a href="diem-den.html#noi-thanh">Nội thành &amp; di tích</a></li>
+                        <li><a href="diem-den.html#tan-vu">Cầu Tân Vũ – Lạch Huyện</a></li>
+                        <li><a href="diem-den.html#bach-long-vi">Đảo Bạch Long Vĩ</a></li>
+                    </ul>
+                </li>
+                <li><a href="am-thuc.html">Ẩm thực</a></li>
+                <li><a href="thu-vien.html">Thư viện</a></li>
+                <li><a href="dat-tour.html">Đặt tour</a></li>
+                <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                <li><a href="gop-y.html">Góp ý</a></li>
+                <li><a href="lien-he.html">Liên hệ</a></li>
+            </ul>
+            <div class="clear"></div> <!-- xóa float để thanh menu có chiều cao -->
+        </div>
+    </nav>
+
+    <section class="page-banner bg-diem-den">
+        <div class="hero-overlay"></div>
+        <div class="banner-text">
+            <h1>Điểm đến</h1>
+            <p>Từ đảo xanh, biển rộng đến phố cũ trăm năm</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> &rsaquo; Điểm đến</p>
+    </div>
+
+    <div class="container main">
+        <!-- Bài 4: Menu đứng (vertical menu) ở cột trái -->
+        <aside class="sidebar left">
+            <div class="sticky-box">
+                <h3 class="vmenu-title">Chọn điểm đến</h3>
+                <ul class="vmenu">
+                    <li><a href="#cat-ba">Cát Bà &ndash; Lan Hạ</a></li>
+                    <li><a href="#do-son">Đồ Sơn</a></li>
+                    <li><a href="#noi-thanh">Nội thành &amp; di tích</a></li>
+                    <li><a href="#tan-vu">Cầu Tân Vũ</a></li>
+                    <li><a href="#bach-long-vi">Bạch Long Vĩ</a></li>
+                </ul>
+                <div class="box box-highlight" style="margin-top: 22px;">
+                    <h3>Muốn đi theo tour?</h3>
+                    <p>Chúng tôi có tour 1 ngày, 2 ngày và 3 ngày đi qua các điểm này.</p>
+                    <a href="dat-tour.html">Xem bảng giá tour &rarr;</a>
+                </div>
+            </div>
+        </aside>
+
+        <article class="content right">
+            <section class="place" id="cat-ba">
+                <figure>
+                    <img src="images/cat-ba.jpg" alt="Đảo Cát Bà và vịnh Lan Hạ" />
+                    <span class="badge">UNESCO</span>
+                    <figcaption>Làng chài trên vịnh Lan Hạ</figcaption>
+                </figure>
+                <h2>Đảo Cát Bà &ndash; Vịnh Lan Hạ</h2>
+                <p class="meta">Cách trung tâm khoảng 50 km &middot; Nên đi: tháng 4 &ndash; 9</p>
+                <p>Cát Bà là đảo lớn nhất trong quần đảo cùng tên, nổi tiếng với <strong>Vườn quốc gia Cát Bà</strong> và những hòn đảo đá vôi nhấp nhô giữa vịnh. Năm <em>2023</em>, quần đảo Cát Bà cùng vịnh Hạ Long được UNESCO công nhận là <mark>Di sản thiên nhiên thế giới</mark>.</p>
+                <p>Vịnh Lan Hạ nước trong xanh, ít tàu thuyền hơn vịnh Hạ Long nên rất hợp để chèo kayak, tắm biển và ngắm làng chài nổi.</p>
+                <h4>Không nên bỏ lỡ</h4>
+                <ul>
+                    <li>Du thuyền và chèo kayak trên vịnh Lan Hạ</li>
+                    <li>Tắm biển ở các bãi Cát Cò</li>
+                    <li>Ngắm hoàng hôn trên Pháo đài Thần Công</li>
+                    <li>Đi bộ xuyên rừng ở Vườn quốc gia Cát Bà</li>
+                    <li>Ăn hải sản ở làng chài Cái Bèo</li>
+                </ul>
+            </section>
+            <section class="place" id="do-son">
+                <figure>
+                    <img src="images/do-son.jpg" alt="Bãi biển Đồ Sơn" />
+                    <span class="badge">Biển</span>
+                    <figcaption>Bãi tắm Đồ Sơn mùa hè</figcaption>
+                </figure>
+                <h2>Bãi biển Đồ Sơn</h2>
+                <p class="meta">Cách trung tâm khoảng 20 km &middot; Nên đi: tháng 5 &ndash; 8</p>
+                <p>Đồ Sơn là một bán đảo nhô ra biển với ba khu bãi tắm nối tiếp nhau. Từ trung tâm thành phố chỉ mất khoảng <em>30 phút</em> đi xe là tới, rất tiện cho chuyến đi trong ngày.</p>
+                <p>Nơi đây còn nổi tiếng với <strong>Lễ hội chọi trâu Đồ Sơn</strong> diễn ra vào mùng 9 tháng 8 âm lịch hằng năm.</p>
+                <h4>Không nên bỏ lỡ</h4>
+                <ul>
+                    <li>Tắm biển ở khu 2 và khu 3</li>
+                    <li>Tham quan Biệt thự Bảo Đại trên đồi</li>
+                    <li>Viếng chùa Hang</li>
+                    <li>Mua hải sản tươi ở chợ cá Đồ Sơn lúc sáng sớm</li>
+                </ul>
+            </section>
+            <section class="place" id="noi-thanh">
+                <figure>
+                    <img src="images/nha-hat-lon.jpg" alt="Nhà hát Lớn Hải Phòng" />
+                    <span class="badge">Kiến trúc</span>
+                    <figcaption>Nhà hát Lớn giữa mùa hoa phượng</figcaption>
+                </figure>
+                <h2>Nội thành &amp; di tích</h2>
+                <p class="meta">Trung tâm thành phố &middot; Đi được quanh năm</p>
+                <p><strong>Nhà hát Lớn Hải Phòng</strong> được xây dựng từ năm 1904 đến 1912 theo kiến trúc Pháp, nằm giữa quảng trường trung tâm. Xung quanh là những dãy phố cũ, quán cà phê và hàng phượng vĩ.</p>
+                <p>Gần đó là <strong>Đền Nghè</strong> thờ Nữ tướng Lê Chân và <strong>chùa Dư Hàng</strong>, một ngôi chùa cổ với nhiều tượng và hoành phi quý.</p>
+                <h4>Không nên bỏ lỡ</h4>
+                <ul>
+                    <li>Chụp ảnh trước Nhà hát Lớn</li>
+                    <li>Viếng Đền Nghè và chùa Dư Hàng</li>
+                    <li>Đi dạo phố đi bộ Tam Bạc buổi tối</li>
+                    <li>Ăn bánh mì cay ở phố cũ</li>
+                </ul>
+            </section>
+            <section class="place" id="tan-vu">
+                <figure>
+                    <img src="images/cau-tan-vu.jpg" alt="Cầu Tân Vũ – Lạch Huyện lúc hoàng hôn" />
+                    <span class="badge">Check-in</span>
+                    <figcaption>Cầu Tân Vũ – Lạch Huyện lúc hoàng hôn</figcaption>
+                </figure>
+                <h2>Cầu Tân Vũ &ndash; Lạch Huyện</h2>
+                <p class="meta">Nối Đình Vũ với đảo Cát Hải &middot; Đẹp nhất lúc hoàng hôn</p>
+                <p>Khánh thành năm <em>2017</em>, cầu Tân Vũ &ndash; Lạch Huyện dài khoảng <strong>5,44 km</strong>, là một trong những cây cầu vượt biển dài nhất Việt Nam. Cầu nối khu kinh tế Đình Vũ với đảo Cát Hải và cảng cửa ngõ quốc tế Lạch Huyện.</p>
+                <p>Đi xe qua cầu lúc chiều tà, bạn sẽ thấy mặt trời lặn trên biển ở cả hai bên. Đây cũng là con đường dẫn tới cáp treo ra đảo Cát Bà.</p>
+                <h4>Không nên bỏ lỡ</h4>
+                <ul>
+                    <li>Ngắm hoàng hôn từ đảo Cát Hải</li>
+                    <li>Kết hợp đi cáp treo vượt biển ra Cát Bà</li>
+                </ul>
+            </section>
+            <section class="place" id="bach-long-vi">
+                <figure>
+                    <img src="images/bach-long-vi.jpg" alt="Hải đăng đảo Bạch Long Vĩ" />
+                    <span class="badge">Đảo xa</span>
+                    <figcaption>Ngọn hải đăng trên đảo</figcaption>
+                </figure>
+                <h2>Đảo Bạch Long Vĩ</h2>
+                <p class="meta">Cách đất liền hơn 100 km &middot; Dành cho người thích phiêu lưu</p>
+                <p>Bạch Long Vĩ là hòn đảo tiền tiêu nằm giữa vịnh Bắc Bộ. Hòn đảo nhỏ, hoang sơ, có ngọn hải đăng và những bờ đá bị sóng gió bào mòn.</p>
+                <p>Muốn ra đảo bạn phải đi tàu nhiều giờ và theo dõi kỹ thời tiết, nên đây là điểm đến cho những ai thật sự thích khám phá.</p>
+                <h4>Không nên bỏ lỡ</h4>
+                <ul>
+                    <li>Leo lên khu vực hải đăng ngắm toàn cảnh đảo</li>
+                    <li>Thưởng thức hải sản đánh bắt xa bờ</li>
+                    <li>Kiểm tra lịch tàu và thời tiết trước khi đi</li>
+                </ul>
+            </section>
+        </article>
+    </div>
+
+    <!-- ===== Bài 3: Layout – FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>Du lịch Hải Phòng</h4>
+                <p>Website giới thiệu điểm đến, ẩm thực và các tour khám phá thành phố Cảng – nơi có biển xanh, đảo đẹp và sắc phượng đỏ rực mỗi mùa hè.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="gioi-thieu.html">Giới thiệu Hải Phòng</a></li>
+                    <li><a href="diem-den.html">Điểm đến nổi bật</a></li>
+                    <li><a href="am-thuc.html">Ẩm thực đặc sản</a></li>
+                    <li><a href="dat-tour.html">Đặt tour</a></li>
+                    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                    <li><a href="gop-y.html">Góp ý</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <address>
+                    [Địa chỉ của bạn], Hải Phòng<br />
+                    Điện thoại: 0123 456 789<br />
+                    Email: <a href="mailto:email-cua-ban@gmail.com">email-cua-ban@gmail.com</a>
+                </address>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Du lịch Hải Phòng &ndash; Dự án môn Xây dựng trang web (WEB1013) &ndash; Thực hiện: [Họ và tên] &ndash; [MSSV]
+        </div>
+    </footer>
+
+    <!-- Bài 4: Nút lên đầu trang – định vị cố định (position: fixed) -->
+    <a class="back-to-top" href="#top" title="Lên đầu trang">&#8679;</a>
+
+</body>
+</html>

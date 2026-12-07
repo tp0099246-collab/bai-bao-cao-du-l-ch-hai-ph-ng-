@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<!-- Bài 1: Cấu trúc trang HTML5 -->
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Bảng giá và phiếu đặt tour du lịch Hải Phòng." />
+    <title>Đặt tour | Du lịch Hải Phòng</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet" />
+    <!-- Bài 2: CSS liên kết ngoài (External style) -->
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+<body id="top">
+
+    <!-- ===== Bài 3: Layout – HEADER ===== -->
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <img src="images/logo.svg" alt="Logo Du lịch Hải Phòng" />
+                <strong>Du lịch Hải Phòng</strong>
+                <em>Thành phố Hoa phượng đỏ</em>
+            </a>
+            <div class="header-contact">
+                Hotline tư vấn
+                <b>0123 456 789</b>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <!-- Bài 4: Menu ngang (ul > li thả nổi) + menu con định vị tuyệt đối -->
+            <ul class="hmenu">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                <li>
+                    <a href="diem-den.html">Điểm đến ▾</a>
+                    <ul class="sub-menu">
+                        <li><a href="diem-den.html#cat-ba">Đảo Cát Bà – Vịnh Lan Hạ</a></li>
+                        <li><a href="diem-den.html#do-son">Bãi biển Đồ Sơn</a></li>
+                        <li><a href="diem-den.html#noi-thanh">Nội thành &amp; di tích</a></li>
+                        <li><a href="diem-den.html#tan-vu">Cầu Tân Vũ – Lạch Huyện</a></li>
+                        <li><a href="diem-den.html#bach-long-vi">Đảo Bạch Long Vĩ</a></li>
+                    </ul>
+                </li>
+                <li><a href="am-thuc.html">Ẩm thực</a></li>
+                <li><a href="thu-vien.html">Thư viện</a></li>
+                <li><a href="dat-tour.html" class="active">Đặt tour</a></li>
+                <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                <li><a href="gop-y.html">Góp ý</a></li>
+                <li><a href="lien-he.html">Liên hệ</a></li>
+            </ul>
+            <div class="clear"></div> <!-- xóa float để thanh menu có chiều cao -->
+        </div>
+    </nav>
+
+    <section class="page-banner bg-dat-tour">
+        <div class="hero-overlay"></div>
+        <div class="banner-text">
+            <h1>Đặt tour</h1>
+            <p>Chọn hành trình, để phần còn lại cho chúng tôi lo</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> &rsaquo; Đặt tour</p>
+    </div>
+
+    <div class="container main">
+        <section class="section">
+            <!-- Bài 6: Bảng tour – mỗi tour là một <tbody>, dùng rowspan gộp tên tour và giá -->
+            <table class="table tours">
+                <caption>Bảng giá tour Hải Phòng 2026</caption>
+                <thead>
+                    <tr>
+                        <th>Tour</th>
+                        <th>Thời gian</th>
+                        <th>Lịch trình</th>
+                        <th>Giá / người</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tour-name" rowspan="2">Nội thành &ndash; Đồ Sơn<br /><small>1 ngày</small></td>
+                        <td>Buổi sáng</td>
+                        <td>Nhà hát Lớn &ndash; Đền Nghè &ndash; chùa Dư Hàng, ăn trưa bánh đa cua</td>
+                        <td class="price" rowspan="2">690.000đ</td>
+                    </tr>
+                    <tr>
+                        <td>Buổi chiều</td>
+                        <td>Đồ Sơn &ndash; Biệt thự Bảo Đại &ndash; tắm biển</td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td class="tour-name" rowspan="2">Cát Bà &ndash; Lan Hạ<br /><small>2 ngày 1 đêm</small></td>
+                        <td>Ngày 1</td>
+                        <td>Cáp treo vượt biển Phù Long &ndash; nhận phòng &ndash; hoàng hôn ở Pháo đài Thần Công</td>
+                        <td class="price" rowspan="2"><del class="price-old">2.490.000đ</del><br />1.990.000đ</td>
+                    </tr>
+                    <tr>
+                        <td>Ngày 2</td>
+                        <td>Du thuyền vịnh Lan Hạ, chèo kayak &ndash; làng chài Cái Bèo</td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td class="tour-name" rowspan="3">Hải Phòng trọn vẹn<br /><small>3 ngày 2 đêm</small></td>
+                        <td>Ngày 1</td>
+                        <td>Tham quan nội thành, tối đi ăn vặt ở phố cũ</td>
+                        <td class="price" rowspan="3">3.590.000đ</td>
+                    </tr>
+                    <tr>
+                        <td>Ngày 2</td>
+                        <td>Ra đảo Cát Bà, du thuyền vịnh Lan Hạ</td>
+                    </tr>
+                    <tr>
+                        <td>Ngày 3</td>
+                        <td>Cầu Tân Vũ &ndash; Đồ Sơn &ndash; trở về</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4">* Giá gồm xe đưa đón, khách sạn tiêu chuẩn, vé tham quan và hướng dẫn viên. Trẻ em dưới 5 tuổi được miễn phí. (Giá minh họa cho dự án học tập.)</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <article class="content">
+            <span class="eyebrow">Đăng ký</span>
+            <h2>Phiếu đặt tour</h2>
+            <p>Điền thông tin bên dưới, chúng tôi sẽ gọi lại trong vòng 24 giờ.</p>
+
+            <div class="form-success" id="thong-bao">
+                <strong>Cảm ơn bạn!</strong> Yêu cầu đặt tour đã được ghi nhận. Chúng tôi sẽ liên hệ sớm nhất.
+            </div>
+
+            <!-- Bài 5: Form có trường file nên dùng method="post" và enctype="multipart/form-data" -->
+            <form class="form" id="form-dat-tour" action="#" method="post" enctype="multipart/form-data">
+
+                <!-- Bài 5: fieldset + legend để nhóm các điều khiển -->
+                <fieldset>
+                    <legend>1. Thông tin liên hệ</legend>
+                    <div class="row">
+                        <div class="half">
+                            <label class="title" for="ho-ten">Họ và tên <span>*</span></label>
+                            <input type="text" id="ho-ten" name="ho-ten" placeholder="Ví dụ: Nguyễn Văn An" required />
+                        </div>
+                        <div class="half">
+                            <label class="title" for="dien-thoai">Số điện thoại <span>*</span></label>
+                            <input type="tel" id="dien-thoai" name="dien-thoai" placeholder="09xx xxx xxx" pattern="[0-9 ]{9,12}" required />
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="half">
+                            <label class="title" for="email">Email <span>*</span></label>
+                            <input type="email" id="email" name="email" placeholder="ban@gmail.com" required />
+                        </div>
+                        <div class="half">
+                            <label class="title" for="noi-o">Bạn đang ở</label>
+                            <!-- Bài 5: select dạng ComboBox (chỉ chọn một) -->
+                            <select id="noi-o" name="noi-o">
+                                <option value="">-- Chọn tỉnh/thành --</option>
+                                <option>Hà Nội</option>
+                                <option>Hải Phòng</option>
+                                <option>Quảng Ninh</option>
+                                <option>TP. Hồ Chí Minh</option>
+                                <option>Tỉnh/thành khác</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <label class="title">Giới tính</label>
+                        <!-- Bài 5: radio cùng name tạo thành một nhóm, chỉ chọn được một -->
+                        <label class="choice"><input type="radio" name="gioi-tinh" value="nam" checked /> Nam</label>
+                        <label class="choice"><input type="radio" name="gioi-tinh" value="nu" /> Nữ</label>
+                        <label class="choice"><input type="radio" name="gioi-tinh" value="khac" /> Khác</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Thông tin chuyến đi</legend>
+                    <div class="row">
+                        <div class="half">
+                            <label class="title" for="tour">Chọn tour <span>*</span></label>
+                            <select id="tour" name="tour" required>
+                                <option value="">-- Chọn tour --</option>
+                                <option value="1N">Nội thành &ndash; Đồ Sơn (1 ngày)</option>
+                                <option value="2N1D" selected>Cát Bà &ndash; Lan Hạ (2 ngày 1 đêm)</option>
+                                <option value="3N2D">Hải Phòng trọn vẹn (3 ngày 2 đêm)</option>
+                            </select>
+                        </div>
+                        <div class="half">
+                            <label class="title" for="ngay-di">Ngày khởi hành <span>*</span></label>
+                            <input type="date" id="ngay-di" name="ngay-di" required />
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="half">
+                            <label class="title" for="nguoi-lon">Số người lớn</label>
+                            <input type="number" id="nguoi-lon" name="nguoi-lon" min="1" max="50" value="2" />
+                        </div>
+                        <div class="half">
+                            <label class="title" for="tre-em">Số trẻ em</label>
+                            <input type="number" id="tre-em" name="tre-em" min="0" max="50" value="0" />
+                        </div>
+                    </div>
+                    <div class="row">
+                        <label class="title">Loại phòng</label>
+                        <label class="choice"><input type="radio" name="phong" value="tieu-chuan" checked /> Tiêu chuẩn</label>
+                        <label class="choice"><input type="radio" name="phong" value="cao-cap" /> Cao cấp (+500.000đ)</label>
+                        <label class="choice"><input type="radio" name="phong" value="view-bien" /> View biển (+800.000đ)</label>
+                    </div>
+                    <div class="row">
+                        <label class="title">Dịch vụ thêm</label>
+                        <!-- Bài 5: checkbox cho phép chọn nhiều -->
+                        <label class="choice"><input type="checkbox" name="dich-vu" value="dua-don" /> Xe đón tại nhà</label>
+                        <label class="choice"><input type="checkbox" name="dich-vu" value="hdv-rieng" /> Hướng dẫn viên riêng</label>
+                        <label class="choice"><input type="checkbox" name="dich-vu" value="kayak" /> Chèo kayak</label>
+                        <label class="choice"><input type="checkbox" name="dich-vu" value="bao-hiem" checked /> Bảo hiểm du lịch</label>
+                    </div>
+                    <div class="row">
+                        <label class="title" for="diem-them">Điểm muốn ghé thêm</label>
+                        <!-- Bài 5: select multiple dạng ListBox (chọn nhiều) -->
+                        <select id="diem-them" name="diem-them" multiple size="4">
+                            <option>Chùa Dư Hàng</option>
+                            <option>Phố đi bộ Tam Bạc</option>
+                            <option>Vườn quốc gia Cát Bà</option>
+                            <option>Biệt thự Bảo Đại</option>
+                            <option>Khu di tích Côn Sơn &ndash; Kiếp Bạc</option>
+                        </select>
+                        <span class="hint">Giữ phím Ctrl (Windows) hoặc Cmd (Mac) để chọn nhiều điểm.</span>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Thông tin khác</legend>
+                    <div class="row">
+                        <label class="title" for="danh-sach">Danh sách đoàn (nếu có)</label>
+                        <!-- Bài 5: Điều khiển file để upload -->
+                        <input type="file" id="danh-sach" name="danh-sach" accept=".xlsx,.docx,.pdf" />
+                        <span class="hint">Chấp nhận file Excel, Word hoặc PDF.</span>
+                    </div>
+                    <div class="row">
+                        <label class="title" for="ghi-chu">Ghi chú</label>
+                        <!-- Bài 5: textarea – ô nhập nhiều dòng -->
+                        <textarea id="ghi-chu" name="ghi-chu" rows="4" cols="50" placeholder="Ví dụ: đoàn có người ăn chay, cần phòng tầng thấp..."></textarea>
+                    </div>
+                    <div class="row">
+                        <label class="choice"><input type="checkbox" name="dong-y" required /> Tôi đồng ý với điều khoản đặt tour</label>
+                    </div>
+                    <!-- Bài 5: Trường ẩn, người dùng không nhìn thấy -->
+                    <input type="hidden" name="nguon" value="website" />
+                </fieldset>
+
+                <div class="actions">
+                    <!-- Bài 5: <button> cho phép nhãn có hình ảnh -->
+                    <button type="submit"><img src="images/logo.svg" alt="" />Gửi yêu cầu</button>
+                    <button type="reset">Nhập lại</button>
+                </div>
+            </form>
+        </article>
+
+        <aside class="sidebar">
+            <div class="box box-highlight">
+                <h3>Cần tư vấn ngay?</h3>
+                <p>Gọi hotline <b>0123 456 789</b><br />(8:00 &ndash; 21:00 mỗi ngày)</p>
+            </div>
+            <div class="box">
+                <h3>Vì sao chọn chúng tôi?</h3>
+                <ul>
+                    <li>Hướng dẫn viên là người Hải Phòng</li>
+                    <li>Lịch trình linh hoạt theo nhóm</li>
+                    <li>Giá rõ ràng, không phát sinh</li>
+                    <li>Hỗ trợ 24/7 trong suốt chuyến đi</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Lưu ý</h3>
+                <ol>
+                    <li>Đặt trước ít nhất 3 ngày.</li>
+                    <li>Mang theo CCCD khi đi cáp treo và lưu trú.</li>
+                    <li>Tour biển có thể đổi lịch nếu thời tiết xấu.</li>
+                </ol>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ===== Bài 3: Layout – FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>Du lịch Hải Phòng</h4>
+                <p>Website giới thiệu điểm đến, ẩm thực và các tour khám phá thành phố Cảng – nơi có biển xanh, đảo đẹp và sắc phượng đỏ rực mỗi mùa hè.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="gioi-thieu.html">Giới thiệu Hải Phòng</a></li>
+                    <li><a href="diem-den.html">Điểm đến nổi bật</a></li>
+                    <li><a href="am-thuc.html">Ẩm thực đặc sản</a></li>
+                    <li><a href="dat-tour.html">Đặt tour</a></li>
+                    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                    <li><a href="gop-y.html">Góp ý</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <address>
+                    [Địa chỉ của bạn], Hải Phòng<br />
+                    Điện thoại: 0123 456 789<br />
+                    Email: <a href="mailto:email-cua-ban@gmail.com">email-cua-ban@gmail.com</a>
+                </address>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Du lịch Hải Phòng &ndash; Dự án môn Xây dựng trang web (WEB1013) &ndash; Thực hiện: [Họ và tên] &ndash; [MSSV]
+        </div>
+    </footer>
+
+    <!-- Bài 4: Nút lên đầu trang – định vị cố định (position: fixed) -->
+    <a class="back-to-top" href="#top" title="Lên đầu trang">&#8679;</a>
+
+    <!-- Website tĩnh chưa có server xử lý form, nên dùng một đoạn JS nhỏ để hiện thông báo -->
+    <script>
+        document.getElementById("form-dat-tour").addEventListener("submit", function (e) {
+            e.preventDefault();
+            var tb = document.getElementById("thong-bao");
+            tb.style.display = "block";
+            tb.scrollIntoView({ behavior: "smooth", block: "center" });
+            this.reset();
+        });
+    </script>
+</body>
+</html>

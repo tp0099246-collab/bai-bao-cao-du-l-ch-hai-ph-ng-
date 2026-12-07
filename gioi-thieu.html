@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<!-- Bài 1: Cấu trúc trang HTML5 -->
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Giới thiệu thành phố Hải Phòng: lịch sử, văn hóa, cách di chuyển." />
+    <title>Giới thiệu | Du lịch Hải Phòng</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet" />
+    <!-- Bài 2: CSS liên kết ngoài (External style) -->
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+<body id="top">
+
+    <!-- ===== Bài 3: Layout – HEADER ===== -->
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <img src="images/logo.svg" alt="Logo Du lịch Hải Phòng" />
+                <strong>Du lịch Hải Phòng</strong>
+                <em>Thành phố Hoa phượng đỏ</em>
+            </a>
+            <div class="header-contact">
+                Hotline tư vấn
+                <b>0123 456 789</b>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <!-- Bài 4: Menu ngang (ul > li thả nổi) + menu con định vị tuyệt đối -->
+            <ul class="hmenu">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="gioi-thieu.html" class="active">Giới thiệu</a></li>
+                <li>
+                    <a href="diem-den.html">Điểm đến ▾</a>
+                    <ul class="sub-menu">
+                        <li><a href="diem-den.html#cat-ba">Đảo Cát Bà – Vịnh Lan Hạ</a></li>
+                        <li><a href="diem-den.html#do-son">Bãi biển Đồ Sơn</a></li>
+                        <li><a href="diem-den.html#noi-thanh">Nội thành &amp; di tích</a></li>
+                        <li><a href="diem-den.html#tan-vu">Cầu Tân Vũ – Lạch Huyện</a></li>
+                        <li><a href="diem-den.html#bach-long-vi">Đảo Bạch Long Vĩ</a></li>
+                    </ul>
+                </li>
+                <li><a href="am-thuc.html">Ẩm thực</a></li>
+                <li><a href="thu-vien.html">Thư viện</a></li>
+                <li><a href="dat-tour.html">Đặt tour</a></li>
+                <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                <li><a href="gop-y.html">Góp ý</a></li>
+                <li><a href="lien-he.html">Liên hệ</a></li>
+            </ul>
+            <div class="clear"></div> <!-- xóa float để thanh menu có chiều cao -->
+        </div>
+    </nav>
+
+    <section class="page-banner bg-gioi-thieu">
+        <div class="hero-overlay"></div>
+        <div class="banner-text">
+            <h1>Giới thiệu Hải Phòng</h1>
+            <p>Lịch sử, văn hóa và con người Đất Cảng</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> &rsaquo; Giới thiệu</p>
+    </div>
+
+    <div class="container main">
+        <article class="content">
+            <section class="section">
+                <span class="eyebrow">Tổng quan</span>
+                <h2>Hải Phòng &ndash; Thành phố Cảng</h2>
+                <!-- Bài 1: Các thẻ định dạng văn bản: strong, em, mark, u, sup -->
+                <p><strong>Hải Phòng</strong> là thành phố trực thuộc Trung ương, nằm ở vùng duyên hải Bắc Bộ, cách Thủ đô Hà Nội khoảng <em>100 km</em> về phía đông. Nhờ có cảng biển lớn bậc nhất miền Bắc, người dân vẫn gọi thân mật nơi đây là <mark>&ldquo;Đất Cảng&rdquo;</mark>.</p>
+                <p>Từ ngày <strong>1/7/2025</strong>, tỉnh Hải Dương được hợp nhất vào thành phố Hải Phòng<sup>[1]</sup>. Nhờ vậy Hải Phòng có thêm nhiều di tích nổi tiếng như <em>Côn Sơn &ndash; Kiếp Bạc</em>, vừa có biển đảo vừa có núi rừng và làng nghề.</p>
+                <p>Mỗi độ tháng năm, sắc đỏ của hoa phượng phủ kín các con phố, vì thế Hải Phòng còn được gọi là <u>Thành phố Hoa phượng đỏ</u>.</p>
+                <img src="images/hoa-phuong.jpg" alt="Phố phường Hải Phòng mùa hoa phượng" />
+            </section>
+
+            <section class="section">
+                <span class="eyebrow">Lịch sử</span>
+                <h2>Dấu mốc đáng nhớ</h2>
+                <!-- Bài 4: Danh sách có thứ tự, kiểu số La Mã (type="I") -->
+                <ol class="timeline" type="I">
+                    <li><strong>Thế kỷ I:</strong> Nữ tướng <em>Lê Chân</em> lập trang An Biên, được xem là tiền thân của vùng đất Hải Phòng.</li>
+                    <li><strong>Năm 938:</strong> Ngô Quyền đánh tan quân Nam Hán trên sông Bạch Đằng, con sông chảy qua vùng đất Hải Phòng ngày nay.</li>
+                    <li><strong>19/7/1888:</strong> Thành phố Hải Phòng chính thức được thành lập.</li>
+                    <li><strong>13/5/1955:</strong> Hải Phòng được giải phóng, nay là Ngày truyền thống của thành phố.</li>
+                    <li><strong>16/9/2023:</strong> UNESCO công nhận <em>Vịnh Hạ Long &ndash; Quần đảo Cát Bà</em> là Di sản thiên nhiên thế giới.</li>
+                    <li><strong>1/7/2025:</strong> Hợp nhất với tỉnh Hải Dương thành thành phố Hải Phòng mới.</li>
+                </ol>
+            </section>
+
+            <section class="section">
+                <span class="eyebrow">Lý do</span>
+                <h2>Vì sao nên đến Hải Phòng?</h2>
+                <!-- Bài 4: Danh sách không thứ tự lồng nhau -->
+                <ul class="check-list">
+                    <li><strong>Thiên nhiên biển đảo</strong>
+                        <ul>
+                            <li>Đảo Cát Bà, vịnh Lan Hạ với hàng trăm đảo đá vôi</li>
+                            <li>Bãi biển Đồ Sơn gần trung tâm thành phố</li>
+                        </ul>
+                    </li>
+                    <li><strong>Văn hóa &ndash; lịch sử</strong>
+                        <ul>
+                            <li>Nhà hát Lớn mang kiến trúc Pháp</li>
+                            <li>Đền Nghè, chùa Dư Hàng, khu di tích Côn Sơn &ndash; Kiếp Bạc</li>
+                        </ul>
+                    </li>
+                    <li><strong>Ẩm thực đường phố</strong> phong phú, giá cả dễ chịu</li>
+                    <li><strong>Đi lại thuận tiện</strong> bằng cao tốc, tàu hỏa hoặc máy bay</li>
+                </ul>
+            </section>
+
+            <section class="section" id="ve-chung-toi">
+                <span class="eyebrow">Về chúng tôi</span>
+                <h2>Đội ngũ Du lịch Hải Phòng</h2>
+                <p><strong>Du lịch Hải Phòng</strong> là website giới thiệu điểm đến, ẩm thực và nhận đặt tour khám phá thành phố Cảng, được xây dựng bởi những người yêu Hải Phòng.</p>
+                <div class="media-row">
+                    <div class="media-col box">
+                        <h3>Tầm nhìn</h3>
+                        <p>Trở thành cẩm nang du lịch Hải Phòng trực tuyến đáng tin cậy, giúp mọi du khách khám phá Đất Cảng dễ dàng hơn.</p>
+                    </div>
+                    <div class="media-col box">
+                        <h3>Sứ mệnh</h3>
+                        <p>Cung cấp thông tin chính xác, gần gũi về điểm đến, ẩm thực, văn hóa; thiết kế tour phù hợp nhiều nhóm khách và góp phần quảng bá hình ảnh thành phố.</p>
+                    </div>
+                </div>
+                <h3>Hình thức hoạt động</h3>
+                <ul class="check-list">
+                    <li>Chia sẻ miễn phí thông tin, kinh nghiệm du lịch Hải Phòng.</li>
+                    <li>Nhận đặt tour trực tuyến qua website và hotline.</li>
+                    <li>Hợp tác với khách sạn, nhà hàng và đơn vị vận chuyển tại địa phương.</li>
+                </ul>
+                <h3>Sơ đồ tổ chức</h3>
+                <!-- Sơ đồ tổ chức dựng bằng danh sách lồng nhau (Bài 4) + float và border (Bài 3) -->
+                <div class="org">
+                    <div class="org-top">Ban điều hành</div>
+                    <ul class="org-row">
+                        <li><b>Phòng Điều hành tour</b>
+                            <ul><li>Hướng dẫn viên</li><li>Đặt phòng &amp; vận chuyển</li></ul>
+                        </li>
+                        <li><b>Phòng Chăm sóc khách hàng</b>
+                            <ul><li>Tư vấn &ndash; hotline</li><li>Tiếp nhận góp ý, hỏi đáp</li></ul>
+                        </li>
+                        <li><b>Phòng Nội dung &amp; Truyền thông</b>
+                            <ul><li>Biên tập website</li><li>Hình ảnh &ndash; video</li></ul>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <span class="eyebrow">Từ điển nhỏ</span>
+                <h2>Hiểu thêm về Hải Phòng</h2>
+                <!-- Bài 4: Danh sách định nghĩa dl / dt / dd -->
+                <dl class="glossary">
+                    <dt>Đất Cảng</dt>
+                    <dd>Tên gọi thân mật của Hải Phòng, gắn với hệ thống cảng biển lâu đời.</dd>
+                    <dt>Thành phố Hoa phượng đỏ</dt>
+                    <dd>Phượng vĩ được trồng khắp phố, nở rộ vào mùa hè và là biểu tượng của thành phố.</dd>
+                    <dt>Lê Chân</dt>
+                    <dd>Nữ tướng thời Hai Bà Trưng, người lập trang An Biên, được thờ tại Đền Nghè.</dd>
+                    <dt>Bánh đa cua</dt>
+                    <dd>Món ăn sáng nổi tiếng nhất, làm từ bánh đa đỏ và nước riêu cua đồng.</dd>
+                </dl>
+                <p class="note">[1] Theo Nghị quyết của Quốc hội về sắp xếp đơn vị hành chính cấp tỉnh năm 2025.</p>
+            </section>
+        </article>
+
+        <aside class="sidebar">
+            <div class="box">
+                <h3>Di chuyển đến Hải Phòng</h3>
+                <ul>
+                    <li><b>Ô tô / xe khách:</b> đi cao tốc Hà Nội &ndash; Hải Phòng, khoảng 1 giờ 30 phút.</li>
+                    <li><b>Tàu hỏa:</b> tuyến Hà Nội &ndash; Hải Phòng, xuống ga Hải Phòng ở trung tâm.</li>
+                    <li><b>Máy bay:</b> hạ cánh tại sân bay quốc tế Cát Bi.</li>
+                    <li><b>Ra đảo Cát Bà:</b> đi cáp treo vượt biển Cát Hải &ndash; Phù Long hoặc tàu cao tốc từ bến Bính.</li>
+                </ul>
+            </div>
+            <div class="box box-highlight">
+                <h3>Thời điểm đẹp nhất</h3>
+                <p>Tháng <b>4 đến 9</b> là mùa biển. Riêng tháng <b>5</b> có cả hoa phượng nở và Lễ hội Hoa Phượng Đỏ.</p>
+                <a href="dat-tour.html">Xem tour phù hợp &rarr;</a>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ===== Bài 3: Layout – FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>Du lịch Hải Phòng</h4>
+                <p>Website giới thiệu điểm đến, ẩm thực và các tour khám phá thành phố Cảng – nơi có biển xanh, đảo đẹp và sắc phượng đỏ rực mỗi mùa hè.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="gioi-thieu.html">Giới thiệu Hải Phòng</a></li>
+                    <li><a href="diem-den.html">Điểm đến nổi bật</a></li>
+                    <li><a href="am-thuc.html">Ẩm thực đặc sản</a></li>
+                    <li><a href="dat-tour.html">Đặt tour</a></li>
+                    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                    <li><a href="gop-y.html">Góp ý</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <address>
+                    [Địa chỉ của bạn], Hải Phòng<br />
+                    Điện thoại: 0123 456 789<br />
+                    Email: <a href="mailto:email-cua-ban@gmail.com">email-cua-ban@gmail.com</a>
+                </address>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Du lịch Hải Phòng &ndash; Dự án môn Xây dựng trang web (WEB1013) &ndash; Thực hiện: [Họ và tên] &ndash; [MSSV]
+        </div>
+    </footer>
+
+    <!-- Bài 4: Nút lên đầu trang – định vị cố định (position: fixed) -->
+    <a class="back-to-top" href="#top" title="Lên đầu trang">&#8679;</a>
+
+</body>
+</html>

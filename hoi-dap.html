@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<!-- Bài 1: Cấu trúc trang HTML5 -->
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Câu hỏi thường gặp khi du lịch Hải Phòng: thời điểm, di chuyển, ăn uống, đặt tour." />
+    <title>Hỏi đáp | Du lịch Hải Phòng</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet" />
+    <!-- Bài 2: CSS liên kết ngoài (External style) -->
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+<body id="top">
+
+    <!-- ===== Bài 3: Layout – HEADER ===== -->
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <img src="images/logo.svg" alt="Logo Du lịch Hải Phòng" />
+                <strong>Du lịch Hải Phòng</strong>
+                <em>Thành phố Hoa phượng đỏ</em>
+            </a>
+            <div class="header-contact">
+                Hotline tư vấn
+                <b>0123 456 789</b>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <!-- Bài 4: Menu ngang (ul > li thả nổi) + menu con định vị tuyệt đối -->
+            <ul class="hmenu">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                <li>
+                    <a href="diem-den.html">Điểm đến ▾</a>
+                    <ul class="sub-menu">
+                        <li><a href="diem-den.html#cat-ba">Đảo Cát Bà – Vịnh Lan Hạ</a></li>
+                        <li><a href="diem-den.html#do-son">Bãi biển Đồ Sơn</a></li>
+                        <li><a href="diem-den.html#noi-thanh">Nội thành &amp; di tích</a></li>
+                        <li><a href="diem-den.html#tan-vu">Cầu Tân Vũ – Lạch Huyện</a></li>
+                        <li><a href="diem-den.html#bach-long-vi">Đảo Bạch Long Vĩ</a></li>
+                    </ul>
+                </li>
+                <li><a href="am-thuc.html">Ẩm thực</a></li>
+                <li><a href="thu-vien.html">Thư viện</a></li>
+                <li><a href="dat-tour.html">Đặt tour</a></li>
+                <li><a href="hoi-dap.html" class="active">Hỏi đáp</a></li>
+                <li><a href="gop-y.html">Góp ý</a></li>
+                <li><a href="lien-he.html">Liên hệ</a></li>
+            </ul>
+            <div class="clear"></div> <!-- xóa float để thanh menu có chiều cao -->
+        </div>
+    </nav>
+
+    <section class="page-banner bg-hoi-dap">
+        <div class="hero-overlay"></div>
+        <div class="banner-text">
+            <h1>Hỏi đáp</h1>
+            <p>Những câu hỏi du khách hay thắc mắc nhất</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> &rsaquo; Hỏi đáp</p>
+    </div>
+
+    <div class="container main">
+        <!-- Bài 4: Menu đứng chọn nhóm câu hỏi -->
+        <aside class="sidebar left">
+            <div class="sticky-box">
+                <h3 class="vmenu-title">Nhóm câu hỏi</h3>
+                <ul class="vmenu">
+                    <li><a href="#chuan-bi">Chuẩn bị chuyến đi</a></li>
+                    <li><a href="#di-chuyen">Di chuyển</a></li>
+                    <li><a href="#an-o">Ăn uống &amp; lưu trú</a></li>
+                    <li><a href="#dat-tour">Đặt tour &amp; thanh toán</a></li>
+                    <li><a href="#dat-cau-hoi">Đặt câu hỏi mới</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <article class="content right">
+            <!-- Bài 4: Danh sách định nghĩa: dt là câu hỏi, dd là câu trả lời -->
+
+            <section class="section faq-group" id="chuan-bi">
+                <h2>Chuẩn bị chuyến đi</h2>
+                <dl class="glossary faq">
+                    <dt>Nên đi Hải Phòng vào mùa nào?</dt>
+                    <dd>Tháng 4 đến tháng 9 là mùa biển, hợp để đi Cát Bà và Đồ Sơn. Tháng 5 có hoa phượng nở đỏ phố và Lễ hội Hoa Phượng Đỏ. Mùa mưa bão (khoảng tháng 7 &ndash; 9) bạn nên theo dõi dự báo thời tiết trước khi ra đảo.</dd>
+                    <dt>Đi Hải Phòng mấy ngày là đủ?</dt>
+                    <dd>Nếu chỉ tham quan nội thành và Đồ Sơn thì <strong>1 ngày</strong> là đủ. Muốn ra đảo Cát Bà, vịnh Lan Hạ thì nên dành <strong>2 &ndash; 3 ngày</strong>.</dd>
+                    <dt>Cần mang theo những gì?</dt>
+                    <dd>Căn cước công dân (cần khi lưu trú, đi cáp treo, tàu), đồ bơi, kem chống nắng, mũ, thuốc chống say tàu xe nếu bạn dễ say sóng.</dd>
+                </dl>
+            </section>
+
+            <section class="section faq-group" id="di-chuyen">
+                <h2>Di chuyển</h2>
+                <dl class="glossary faq">
+                    <dt>Từ Hà Nội đi Hải Phòng bằng cách nào?</dt>
+                    <dd>Đi ô tô hoặc xe khách theo cao tốc Hà Nội &ndash; Hải Phòng mất khoảng 1 giờ 30 phút. Ngoài ra có thể đi tàu hỏa đến ga Hải Phòng ở trung tâm thành phố.</dd>
+                    <dt>Ra đảo Cát Bà như thế nào?</dt>
+                    <dd>Bạn có thể đi cáp treo vượt biển Cát Hải &ndash; Phù Long hoặc tàu cao tốc từ bến Bính. Nên kiểm tra giờ chạy trước vì có thể thay đổi theo mùa và thời tiết.</dd>
+                    <dt>Đi lại trong thành phố bằng gì?</dt>
+                    <dd>Taxi, xe công nghệ, xe buýt hoặc thuê xe máy đều tiện. Các điểm trong nội thành như Nhà hát Lớn, Đền Nghè, phố Tam Bạc khá gần nhau, có thể đi bộ.</dd>
+                </dl>
+            </section>
+
+            <section class="section faq-group" id="an-o">
+                <h2>Ăn uống &amp; lưu trú</h2>
+                <dl class="glossary faq">
+                    <dt>Nên ăn bánh đa cua lúc nào?</dt>
+                    <dd>Buổi sáng là ngon nhất, khi nồi nước dùng vừa nấu xong. Xem thêm các món khác ở trang <a href="am-thuc.html">Ẩm thực</a>.</dd>
+                    <dt>Ăn hải sản có sợ bị "chặt chém" không?</dt>
+                    <dd>Bạn nên chọn quán có bảng giá rõ ràng và hỏi giá theo cân trước khi gọi món.</dd>
+                    <dt>Nên ở khu vực nào?</dt>
+                    <dd>Ở nội thành nếu muốn đi phố và ăn uống; ở thị trấn Cát Bà nếu muốn khám phá đảo và vịnh Lan Hạ; ở Đồ Sơn nếu chỉ đi tắm biển.</dd>
+                </dl>
+            </section>
+
+            <section class="section faq-group" id="dat-tour">
+                <h2>Đặt tour &amp; thanh toán</h2>
+                <dl class="glossary faq">
+                    <dt>Đặt tour như thế nào?</dt>
+                    <dd>Điền phiếu ở trang <a href="dat-tour.html">Đặt tour</a> hoặc gọi hotline 0123 456 789. Nhân viên sẽ gọi lại xác nhận trong vòng 24 giờ.</dd>
+                    <dt>Trẻ em có được giảm giá không?</dt>
+                    <dd>Trẻ em dưới 5 tuổi được miễn phí, trẻ từ 5 đến 10 tuổi giảm 50% (chính sách minh họa).</dd>
+                    <dt>Nếu muốn hủy tour thì sao?</dt>
+                    <dd>Báo hủy trước 3 ngày được hoàn toàn bộ tiền cọc; tour biển bị hủy do thời tiết xấu sẽ được đổi ngày miễn phí (chính sách minh họa).</dd>
+                </dl>
+            </section>
+
+            <section class="section" id="dat-cau-hoi">
+                <span class="eyebrow">Chưa thấy câu trả lời?</span>
+                <h2>Gửi câu hỏi cho chúng tôi</h2>
+
+                <div class="form-success" id="thong-bao">
+                    <strong>Đã nhận câu hỏi!</strong> Chúng tôi sẽ trả lời qua email trong vòng 48 giờ.
+                </div>
+
+                <!-- Bài 5: Form đặt câu hỏi -->
+                <form class="form" id="form-hoi-dap" action="#" method="post">
+                    <fieldset>
+                        <legend>Câu hỏi của bạn</legend>
+                        <div class="row">
+                            <div class="half">
+                                <label class="title" for="hd-ten">Họ và tên <span>*</span></label>
+                                <input type="text" id="hd-ten" name="ho-ten" placeholder="Nguyễn Văn An" required />
+                            </div>
+                            <div class="half">
+                                <label class="title" for="hd-email">Email nhận trả lời <span>*</span></label>
+                                <input type="email" id="hd-email" name="email" placeholder="ban@gmail.com" required />
+                            </div>
+                        </div>
+                        <div class="row">
+                            <label class="title" for="hd-nhom">Nhóm câu hỏi</label>
+                            <select id="hd-nhom" name="nhom">
+                                <option>Chuẩn bị chuyến đi</option>
+                                <option>Di chuyển</option>
+                                <option>Ăn uống &amp; lưu trú</option>
+                                <option>Đặt tour &amp; thanh toán</option>
+                                <option>Khác</option>
+                            </select>
+                        </div>
+                        <div class="row">
+                            <label class="title" for="hd-cau-hoi">Nội dung câu hỏi <span>*</span></label>
+                            <textarea id="hd-cau-hoi" name="cau-hoi" rows="5" placeholder="Ví dụ: Đi Cát Bà tháng 10 có tắm biển được không?" required></textarea>
+                        </div>
+                        <div class="row">
+                            <label class="choice"><input type="checkbox" name="cong-khai" value="co" checked /> Đồng ý đăng câu hỏi lên trang Hỏi đáp (ẩn email)</label>
+                        </div>
+                    </fieldset>
+                    <div class="actions">
+                        <button type="submit">Gửi câu hỏi</button>
+                        <button type="reset">Nhập lại</button>
+                    </div>
+                </form>
+            </section>
+        </article>
+    </div>
+
+    <!-- ===== Bài 3: Layout – FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>Du lịch Hải Phòng</h4>
+                <p>Website giới thiệu điểm đến, ẩm thực và các tour khám phá thành phố Cảng – nơi có biển xanh, đảo đẹp và sắc phượng đỏ rực mỗi mùa hè.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="gioi-thieu.html">Giới thiệu Hải Phòng</a></li>
+                    <li><a href="diem-den.html">Điểm đến nổi bật</a></li>
+                    <li><a href="am-thuc.html">Ẩm thực đặc sản</a></li>
+                    <li><a href="dat-tour.html">Đặt tour</a></li>
+                    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                    <li><a href="gop-y.html">Góp ý</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <address>
+                    [Địa chỉ của bạn], Hải Phòng<br />
+                    Điện thoại: 0123 456 789<br />
+                    Email: <a href="mailto:email-cua-ban@gmail.com">email-cua-ban@gmail.com</a>
+                </address>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Du lịch Hải Phòng &ndash; Dự án môn Xây dựng trang web (WEB1013) &ndash; Thực hiện: [Họ và tên] &ndash; [MSSV]
+        </div>
+    </footer>
+
+    <!-- Bài 4: Nút lên đầu trang – định vị cố định (position: fixed) -->
+    <a class="back-to-top" href="#top" title="Lên đầu trang">&#8679;</a>
+
+    <!-- Website tĩnh chưa có server xử lý form, nên dùng một đoạn JS nhỏ để hiện thông báo -->
+    <script>
+        document.getElementById("form-hoi-dap").addEventListener("submit", function (e) {
+            e.preventDefault();
+            var tb = document.getElementById("thong-bao");
+            tb.style.display = "block";
+            tb.scrollIntoView({ behavior: "smooth", block: "center" });
+            this.reset();
+        });
+    </script>
+</body>
+</html>

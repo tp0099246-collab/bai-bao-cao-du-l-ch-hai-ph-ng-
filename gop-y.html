@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<!-- Bài 1: Cấu trúc trang HTML5 -->
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Gửi góp ý về website và các tour du lịch Hải Phòng." />
+    <title>Góp ý | Du lịch Hải Phòng</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet" />
+    <!-- Bài 2: CSS liên kết ngoài (External style) -->
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+<body id="top">
+
+    <!-- ===== Bài 3: Layout – HEADER ===== -->
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <img src="images/logo.svg" alt="Logo Du lịch Hải Phòng" />
+                <strong>Du lịch Hải Phòng</strong>
+                <em>Thành phố Hoa phượng đỏ</em>
+            </a>
+            <div class="header-contact">
+                Hotline tư vấn
+                <b>0123 456 789</b>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <!-- Bài 4: Menu ngang (ul > li thả nổi) + menu con định vị tuyệt đối -->
+            <ul class="hmenu">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                <li>
+                    <a href="diem-den.html">Điểm đến ▾</a>
+                    <ul class="sub-menu">
+                        <li><a href="diem-den.html#cat-ba">Đảo Cát Bà – Vịnh Lan Hạ</a></li>
+                        <li><a href="diem-den.html#do-son">Bãi biển Đồ Sơn</a></li>
+                        <li><a href="diem-den.html#noi-thanh">Nội thành &amp; di tích</a></li>
+                        <li><a href="diem-den.html#tan-vu">Cầu Tân Vũ – Lạch Huyện</a></li>
+                        <li><a href="diem-den.html#bach-long-vi">Đảo Bạch Long Vĩ</a></li>
+                    </ul>
+                </li>
+                <li><a href="am-thuc.html">Ẩm thực</a></li>
+                <li><a href="thu-vien.html">Thư viện</a></li>
+                <li><a href="dat-tour.html">Đặt tour</a></li>
+                <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                <li><a href="gop-y.html" class="active">Góp ý</a></li>
+                <li><a href="lien-he.html">Liên hệ</a></li>
+            </ul>
+            <div class="clear"></div> <!-- xóa float để thanh menu có chiều cao -->
+        </div>
+    </nav>
+
+    <section class="page-banner bg-gop-y">
+        <div class="hero-overlay"></div>
+        <div class="banner-text">
+            <h1>Góp ý</h1>
+            <p>Mỗi ý kiến của bạn giúp chúng tôi tốt hơn</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> &rsaquo; Góp ý</p>
+    </div>
+
+    <div class="container main">
+        <article class="content">
+            <span class="eyebrow">Ý kiến của bạn</span>
+            <h2>Phiếu góp ý</h2>
+            <p>Hãy cho chúng tôi biết bạn thấy website và các chuyến đi như thế nào. Những ô có dấu <b style="color:#d7263d">*</b> là bắt buộc.</p>
+
+            <div class="form-success" id="thong-bao">
+                <strong>Cảm ơn bạn đã góp ý!</strong> Ý kiến của bạn đã được gửi tới bộ phận Chăm sóc khách hàng.
+            </div>
+
+            <!-- Bài 5: Form góp ý – có trường file nên dùng post + multipart/form-data -->
+            <form class="form" id="form-gop-y" action="#" method="post" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>1. Thông tin người góp ý</legend>
+                    <div class="row">
+                        <div class="half">
+                            <label class="title" for="gy-ten">Họ và tên</label>
+                            <input type="text" id="gy-ten" name="ho-ten" placeholder="Có thể để trống nếu muốn ẩn danh" />
+                        </div>
+                        <div class="half">
+                            <label class="title" for="gy-email">Email <span>*</span></label>
+                            <input type="email" id="gy-email" name="email" placeholder="ban@gmail.com" required />
+                        </div>
+                    </div>
+                    <div class="row">
+                        <label class="title">Bạn là</label>
+                        <label class="choice"><input type="radio" name="doi-tuong" value="da-di" checked /> Khách đã đi tour</label>
+                        <label class="choice"><input type="radio" name="doi-tuong" value="tim-hieu" /> Đang tìm hiểu</label>
+                        <label class="choice"><input type="radio" name="doi-tuong" value="khac" /> Khác</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Nội dung góp ý</legend>
+                    <div class="row">
+                        <label class="title">Mức độ hài lòng chung <span>*</span></label>
+                        <!-- Bài 5: nhóm radio -->
+                        <label class="choice"><input type="radio" name="hai-long" value="5" required /> Rất hài lòng</label>
+                        <label class="choice"><input type="radio" name="hai-long" value="4" /> Hài lòng</label>
+                        <label class="choice"><input type="radio" name="hai-long" value="3" /> Bình thường</label>
+                        <label class="choice"><input type="radio" name="hai-long" value="2" /> Chưa hài lòng</label>
+                    </div>
+                    <div class="row">
+                        <label class="title">Bạn muốn góp ý về</label>
+                        <!-- Bài 5: checkbox chọn nhiều -->
+                        <label class="choice"><input type="checkbox" name="ve" value="giao-dien" /> Giao diện website</label>
+                        <label class="choice"><input type="checkbox" name="ve" value="noi-dung" /> Nội dung thông tin</label>
+                        <label class="choice"><input type="checkbox" name="ve" value="tour" /> Chất lượng tour</label>
+                        <label class="choice"><input type="checkbox" name="ve" value="hdv" /> Hướng dẫn viên</label>
+                        <label class="choice"><input type="checkbox" name="ve" value="gia" /> Giá cả</label>
+                    </div>
+                    <div class="row">
+                        <div class="half">
+                            <label class="title" for="gy-trang">Trang liên quan</label>
+                            <select id="gy-trang" name="trang">
+                                <option value="">-- Không cụ thể --</option>
+                                <option>Trang chủ</option>
+                                <option>Giới thiệu</option>
+                                <option>Điểm đến</option>
+                                <option>Ẩm thực</option>
+                                <option>Thư viện</option>
+                                <option>Đặt tour</option>
+                            </select>
+                        </div>
+                        <div class="half">
+                            <label class="title" for="gy-tour">Tour đã tham gia</label>
+                            <select id="gy-tour" name="tour">
+                                <option value="">-- Chưa đi tour --</option>
+                                <option>Nội thành &ndash; Đồ Sơn (1 ngày)</option>
+                                <option>Cát Bà &ndash; Lan Hạ (2 ngày 1 đêm)</option>
+                                <option>Hải Phòng trọn vẹn (3 ngày 2 đêm)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <label class="title" for="gy-noi-dung">Nội dung góp ý <span>*</span></label>
+                        <textarea id="gy-noi-dung" name="noi-dung" rows="6" placeholder="Điều bạn thích, điều cần cải thiện..." required></textarea>
+                    </div>
+                    <div class="row">
+                        <label class="title" for="gy-anh">Ảnh minh họa (nếu có)</label>
+                        <input type="file" id="gy-anh" name="anh" accept="image/*" />
+                        <span class="hint">Ví dụ: ảnh chụp màn hình lỗi trên website.</span>
+                    </div>
+                    <div class="row">
+                        <label class="choice"><input type="checkbox" name="lien-he-lai" value="co" checked /> Tôi muốn được liên hệ lại về góp ý này</label>
+                    </div>
+                    <input type="hidden" name="loai" value="gop-y" />
+                </fieldset>
+
+                <div class="actions">
+                    <button type="submit"><img src="images/logo.svg" alt="" />Gửi góp ý</button>
+                    <button type="reset">Nhập lại</button>
+                </div>
+            </form>
+        </article>
+
+        <aside class="sidebar">
+            <div class="box box-highlight">
+                <h3>Chúng tôi lắng nghe</h3>
+                <p>Mọi góp ý đều được đọc và phản hồi trong vòng <b>48 giờ</b> làm việc.</p>
+            </div>
+            <div class="box">
+                <h3>Quy trình xử lý góp ý</h3>
+                <ol>
+                    <li>Tiếp nhận góp ý</li>
+                    <li>Chuyển đến bộ phận phụ trách</li>
+                    <li>Xử lý và cải thiện</li>
+                    <li>Phản hồi lại cho bạn qua email</li>
+                </ol>
+            </div>
+            <div class="box">
+                <h3>Cần hỗ trợ gấp?</h3>
+                <p>Gọi hotline <b>0123 456 789</b> hoặc xem trang <a href="hoi-dap.html">Hỏi đáp</a>.</p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ===== Bài 3: Layout – FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>Du lịch Hải Phòng</h4>
+                <p>Website giới thiệu điểm đến, ẩm thực và các tour khám phá thành phố Cảng – nơi có biển xanh, đảo đẹp và sắc phượng đỏ rực mỗi mùa hè.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="gioi-thieu.html">Giới thiệu Hải Phòng</a></li>
+                    <li><a href="diem-den.html">Điểm đến nổi bật</a></li>
+                    <li><a href="am-thuc.html">Ẩm thực đặc sản</a></li>
+                    <li><a href="dat-tour.html">Đặt tour</a></li>
+                    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                    <li><a href="gop-y.html">Góp ý</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <address>
+                    [Địa chỉ của bạn], Hải Phòng<br />
+                    Điện thoại: 0123 456 789<br />
+                    Email: <a href="mailto:email-cua-ban@gmail.com">email-cua-ban@gmail.com</a>
+                </address>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Du lịch Hải Phòng &ndash; Dự án môn Xây dựng trang web (WEB1013) &ndash; Thực hiện: [Họ và tên] &ndash; [MSSV]
+        </div>
+    </footer>
+
+    <!-- Bài 4: Nút lên đầu trang – định vị cố định (position: fixed) -->
+    <a class="back-to-top" href="#top" title="Lên đầu trang">&#8679;</a>
+
+    <!-- Website tĩnh chưa có server xử lý form, nên dùng một đoạn JS nhỏ để hiện thông báo -->
+    <script>
+        document.getElementById("form-gop-y").addEventListener("submit", function (e) {
+            e.preventDefault();
+            var tb = document.getElementById("thong-bao");
+            tb.style.display = "block";
+            tb.scrollIntoView({ behavior: "smooth", block: "center" });
+            this.reset();
+        });
+    </script>
+</body>
+</html>

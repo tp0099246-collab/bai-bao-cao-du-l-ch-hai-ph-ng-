@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<!-- Bài 1: Cấu trúc trang HTML5 -->
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Đặc sản Hải Phòng: bánh đa cua, nem cua bể, bánh mì cay và bảng giá tham khảo." />
+    <title>Ẩm thực | Du lịch Hải Phòng</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet" />
+    <!-- Bài 2: CSS liên kết ngoài (External style) -->
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+<body id="top">
+
+    <!-- ===== Bài 3: Layout – HEADER ===== -->
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <img src="images/logo.svg" alt="Logo Du lịch Hải Phòng" />
+                <strong>Du lịch Hải Phòng</strong>
+                <em>Thành phố Hoa phượng đỏ</em>
+            </a>
+            <div class="header-contact">
+                Hotline tư vấn
+                <b>0123 456 789</b>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <!-- Bài 4: Menu ngang (ul > li thả nổi) + menu con định vị tuyệt đối -->
+            <ul class="hmenu">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                <li>
+                    <a href="diem-den.html">Điểm đến ▾</a>
+                    <ul class="sub-menu">
+                        <li><a href="diem-den.html#cat-ba">Đảo Cát Bà – Vịnh Lan Hạ</a></li>
+                        <li><a href="diem-den.html#do-son">Bãi biển Đồ Sơn</a></li>
+                        <li><a href="diem-den.html#noi-thanh">Nội thành &amp; di tích</a></li>
+                        <li><a href="diem-den.html#tan-vu">Cầu Tân Vũ – Lạch Huyện</a></li>
+                        <li><a href="diem-den.html#bach-long-vi">Đảo Bạch Long Vĩ</a></li>
+                    </ul>
+                </li>
+                <li><a href="am-thuc.html" class="active">Ẩm thực</a></li>
+                <li><a href="thu-vien.html">Thư viện</a></li>
+                <li><a href="dat-tour.html">Đặt tour</a></li>
+                <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                <li><a href="gop-y.html">Góp ý</a></li>
+                <li><a href="lien-he.html">Liên hệ</a></li>
+            </ul>
+            <div class="clear"></div> <!-- xóa float để thanh menu có chiều cao -->
+        </div>
+    </nav>
+
+    <section class="page-banner bg-am-thuc">
+        <div class="hero-overlay"></div>
+        <div class="banner-text">
+            <h1>Ẩm thực Đất Cảng</h1>
+            <p>Ăn một lần là nhớ cả đời</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> &rsaquo; Ẩm thực</p>
+    </div>
+
+    <div class="container main">
+        <article class="content">
+            <section class="section" id="dac-san">
+                <span class="eyebrow">Đặc sản</span>
+                <h2>Những món nhất định phải thử</h2>
+                <p>Ẩm thực Hải Phòng mộc mạc, đậm đà và rất &ldquo;đường phố&rdquo;. Nhiều món chỉ có giá vài chục nghìn đồng nhưng khiến du khách phải quay lại.</p>
+                <div class="cards">
+                    <div class="card">
+                        <div class="thumb"><img src="images/banh-da-cua.jpg" alt="Bánh đa cua" /><span class="badge">Món nước</span></div>
+                        <div class="card-body"><h3>Bánh đa cua</h3><p>Sợi bánh đa đỏ dai dai, nước riêu cua đồng ngọt thanh, thêm chả lá lốt, tóp mỡ và rau muống.</p></div>
+                    </div>
+                    <div class="card">
+                        <div class="thumb"><img src="images/bun-ca-cay.jpg" alt="Bún cá cay" /><span class="badge">Món nước</span></div>
+                        <div class="card-body"><h3>Bún cá cay</h3><p>Nước dùng chua cay vừa miệng, cá rán vàng, chả cá và rau cải ăn kèm.</p></div>
+                    </div>
+                    <div class="card">
+                        <div class="thumb"><img src="images/banh-duc-tau.jpg" alt="Bánh đúc tàu" /><span class="badge">Món nước</span></div>
+                        <div class="card-body"><h3>Bánh đúc tàu</h3><p>Bánh đúc mềm mượt chan nước dùng xương, thịt băm, mộc nhĩ và hành phi.</p></div>
+                    </div>
+                    <div class="card">
+                        <div class="thumb"><img src="images/nem-cua-be.jpg" alt="Nem cua bể" /><span class="badge">Ăn chơi</span></div>
+                        <div class="card-body"><h3>Nem cua bể</h3><p>Nem gói hình vuông, nhân thịt cua biển, rán giòn, chấm nước mắm chua ngọt.</p></div>
+                    </div>
+                    <div class="card">
+                        <div class="thumb"><img src="images/banh-mi-cay.jpg" alt="Bánh mì cay" /><span class="badge">Ăn chơi</span></div>
+                        <div class="card-body"><h3>Bánh mì cay</h3><p>Ổ bánh mì nhỏ dài bằng ngón tay, nhân pate, nướng giòn và chấm tương ớt.</p></div>
+                    </div>
+                    <div class="card">
+                        <div class="thumb"><img src="images/nom-sua.jpg" alt="Nộm sứa" /><span class="badge">Ăn chơi</span></div>
+                        <div class="card-body"><h3>Nộm sứa</h3><p>Sứa giòn sần sật trộn rau thơm, lạc rang và nước trộn chua ngọt.</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="bang-gia">
+                <!-- Bài 6: Bảng có caption, thead, tbody, tfoot; gộp ô bằng rowspan và colspan -->
+                <table class="table">
+                    <caption>Bảng giá tham khảo các món đặc sản</caption>
+                    <thead>
+                        <tr>
+                            <th>Nhóm</th>
+                            <th>Món ăn</th>
+                            <th>Hương vị</th>
+                            <th>Nên ăn vào</th>
+                            <th>Giá tham khảo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th rowspan="3">Món nước</th>
+                            <td>Bánh đa cua</td>
+                            <td>Ngọt thanh, đậm vị cua</td>
+                            <td>Bữa sáng</td>
+                            <td class="price">35.000 &ndash; 50.000đ</td>
+                        </tr>
+                        <tr>
+                            <td>Bún cá cay</td>
+                            <td>Chua cay</td>
+                            <td>Sáng, trưa</td>
+                            <td class="price">35.000 &ndash; 50.000đ</td>
+                        </tr>
+                        <tr>
+                            <td>Bánh đúc tàu</td>
+                            <td>Thanh nhẹ, mềm mượt</td>
+                            <td>Buổi chiều</td>
+                            <td class="price">25.000 &ndash; 35.000đ</td>
+                        </tr>
+                        <tr>
+                            <th rowspan="3">Ăn chơi</th>
+                            <td>Nem cua bể</td>
+                            <td>Giòn, ngọt thịt cua</td>
+                            <td>Bữa chính</td>
+                            <td class="price">20.000 &ndash; 35.000đ/chiếc</td>
+                        </tr>
+                        <tr>
+                            <td>Bánh mì cay</td>
+                            <td>Giòn, cay nhẹ</td>
+                            <td>Chiều tối</td>
+                            <td class="price">5.000 &ndash; 7.000đ/chiếc</td>
+                        </tr>
+                        <tr>
+                            <td>Nộm sứa</td>
+                            <td>Giòn, chua ngọt</td>
+                            <td>Buổi trưa</td>
+                            <td class="price">40.000 &ndash; 70.000đ/đĩa</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="5">* Giá chỉ mang tính tham khảo, có thể khác nhau tùy quán và thời điểm.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+        </article>
+
+        <aside class="sidebar">
+            <div class="sticky-box">
+                <h3 class="vmenu-title">Trong trang này</h3>
+                <ul class="vmenu">
+                    <li><a href="#dac-san">Món đặc sản</a></li>
+                    <li><a href="#bang-gia">Bảng giá tham khảo</a></li>
+                    <li><a href="#meo">Mẹo ăn uống</a></li>
+                </ul>
+                <div class="box" id="meo" style="margin-top: 22px;">
+                    <h3>Mẹo ăn uống</h3>
+                    <!-- Bài 4: Danh sách có thứ tự bắt đầu từ số 1 -->
+                    <ol>
+                        <li>Ăn bánh đa cua vào buổi sáng, khi nồi nước dùng vừa nấu xong.</li>
+                        <li>Hỏi giá trước khi gọi hải sản theo cân.</li>
+                        <li>Bánh mì cay ngon nhất khi vừa nướng xong, còn nóng giòn.</li>
+                    </ol>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ===== Bài 3: Layout – FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>Du lịch Hải Phòng</h4>
+                <p>Website giới thiệu điểm đến, ẩm thực và các tour khám phá thành phố Cảng – nơi có biển xanh, đảo đẹp và sắc phượng đỏ rực mỗi mùa hè.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="gioi-thieu.html">Giới thiệu Hải Phòng</a></li>
+                    <li><a href="diem-den.html">Điểm đến nổi bật</a></li>
+                    <li><a href="am-thuc.html">Ẩm thực đặc sản</a></li>
+                    <li><a href="dat-tour.html">Đặt tour</a></li>
+                    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                    <li><a href="gop-y.html">Góp ý</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <address>
+                    [Địa chỉ của bạn], Hải Phòng<br />
+                    Điện thoại: 0123 456 789<br />
+                    Email: <a href="mailto:email-cua-ban@gmail.com">email-cua-ban@gmail.com</a>
+                </address>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Du lịch Hải Phòng &ndash; Dự án môn Xây dựng trang web (WEB1013) &ndash; Thực hiện: [Họ và tên] &ndash; [MSSV]
+        </div>
+    </footer>
+
+    <!-- Bài 4: Nút lên đầu trang – định vị cố định (position: fixed) -->
+    <a class="back-to-top" href="#top" title="Lên đầu trang">&#8679;</a>
+
+</body>
+</html>

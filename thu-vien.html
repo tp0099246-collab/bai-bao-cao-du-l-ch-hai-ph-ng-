@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<!-- Bài 1: Cấu trúc trang HTML5 -->
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Ảnh, video và âm thanh về du lịch Hải Phòng." />
+    <title>Thư viện ảnh & video | Du lịch Hải Phòng</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet" />
+    <!-- Bài 2: CSS liên kết ngoài (External style) -->
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+<body id="top">
+
+    <!-- ===== Bài 3: Layout – HEADER ===== -->
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <img src="images/logo.svg" alt="Logo Du lịch Hải Phòng" />
+                <strong>Du lịch Hải Phòng</strong>
+                <em>Thành phố Hoa phượng đỏ</em>
+            </a>
+            <div class="header-contact">
+                Hotline tư vấn
+                <b>0123 456 789</b>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <!-- Bài 4: Menu ngang (ul > li thả nổi) + menu con định vị tuyệt đối -->
+            <ul class="hmenu">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                <li>
+                    <a href="diem-den.html">Điểm đến ▾</a>
+                    <ul class="sub-menu">
+                        <li><a href="diem-den.html#cat-ba">Đảo Cát Bà – Vịnh Lan Hạ</a></li>
+                        <li><a href="diem-den.html#do-son">Bãi biển Đồ Sơn</a></li>
+                        <li><a href="diem-den.html#noi-thanh">Nội thành &amp; di tích</a></li>
+                        <li><a href="diem-den.html#tan-vu">Cầu Tân Vũ – Lạch Huyện</a></li>
+                        <li><a href="diem-den.html#bach-long-vi">Đảo Bạch Long Vĩ</a></li>
+                    </ul>
+                </li>
+                <li><a href="am-thuc.html">Ẩm thực</a></li>
+                <li><a href="thu-vien.html" class="active">Thư viện</a></li>
+                <li><a href="dat-tour.html">Đặt tour</a></li>
+                <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                <li><a href="gop-y.html">Góp ý</a></li>
+                <li><a href="lien-he.html">Liên hệ</a></li>
+            </ul>
+            <div class="clear"></div> <!-- xóa float để thanh menu có chiều cao -->
+        </div>
+    </nav>
+
+    <section class="page-banner bg-thu-vien">
+        <div class="hero-overlay"></div>
+        <div class="banner-text">
+            <h1>Thư viện ảnh &amp; video</h1>
+            <p>Ngắm Hải Phòng qua ống kính</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <p class="breadcrumb"><a href="index.html">Trang chủ</a> &rsaquo; Thư viện</p>
+    </div>
+
+    <div class="container main">
+        <article class="content full">
+
+            <!-- Bài 7: Slideshow ảnh (nút điều hướng được định vị tuyệt đối – Bài 4) -->
+            <div class="slideshow" id="slideshow">
+            <div class="slide active">
+                <img src="images/banner.jpg" alt="Hoàng hôn trên vịnh" />
+                <div class="slide-caption"><h3>Hoàng hôn trên vịnh</h3><p>Khoảnh khắc mặt trời lặn giữa những đảo đá vôi</p></div>
+            </div>
+            <div class="slide">
+                <img src="images/cat-ba.jpg" alt="Vịnh Lan Hạ" />
+                <div class="slide-caption"><h3>Vịnh Lan Hạ</h3><p>Làng chài nổi giữa làn nước xanh ngọc</p></div>
+            </div>
+            <div class="slide">
+                <img src="images/do-son.jpg" alt="Bãi biển Đồ Sơn" />
+                <div class="slide-caption"><h3>Bãi biển Đồ Sơn</h3><p>Ngày hè đông vui bên bờ biển</p></div>
+            </div>
+            <div class="slide">
+                <img src="images/nha-hat-lon.jpg" alt="Nhà hát Lớn" />
+                <div class="slide-caption"><h3>Nhà hát Lớn</h3><p>Biểu tượng kiến trúc giữa lòng thành phố</p></div>
+            </div>
+            <div class="slide">
+                <img src="images/cau-tan-vu.jpg" alt="Cầu Tân Vũ – Lạch Huyện" />
+                <div class="slide-caption"><h3>Cầu Tân Vũ – Lạch Huyện</h3><p>Cây cầu vượt biển dài hơn 5 km</p></div>
+            </div>
+            <div class="slide">
+                <img src="images/hoa-phuong.jpg" alt="Mùa hoa phượng" />
+                <div class="slide-caption"><h3>Mùa hoa phượng</h3><p>Những con phố nhuộm đỏ mỗi tháng năm</p></div>
+            </div>
+                <button class="slide-btn prev" type="button" title="Ảnh trước">&#10094;</button>
+                <button class="slide-btn next" type="button" title="Ảnh sau">&#10095;</button>
+                <div class="dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+            </div>
+
+            <section class="section">
+                <span class="eyebrow">Video</span>
+                <h2>Hải Phòng chuyển động</h2>
+                <div class="media-row">
+                    <div class="media-col">
+                        <h3>Video giới thiệu</h3>
+                        <!-- Bài 6: Thẻ <video> với ảnh đại diện (poster) và thanh điều khiển -->
+                        <video class="video-frame" src="media/videohaiphong.mp4" poster="images/poster-video.jpg" controls loop>
+                            Trình duyệt của bạn không hỗ trợ thẻ video.
+                        </video>
+                    </div>
+                    <div class="media-col">
+                        <h3>Hải Phòng từ trên cao (YouTube)</h3>
+                        <!-- Bài 7: Nhúng video YouTube bằng iframe -->
+                        <iframe class="video-frame" src="https://www.youtube.com/embed/HENUW3htuVw"
+                                title="Thành phố Hải Phòng nhìn từ trên cao"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="box">
+                    <h3>Âm thanh của biển</h3>
+                    <p>Bấm nghe tiếng sóng biển trong lúc xem ảnh nhé.</p>
+                    <!-- Bài 6: Thẻ <audio> có thanh điều khiển, phát lặp lại.
+                         Muốn làm nhạc nền: bỏ controls, thêm autoplay:
+                         <audio src="media/song-bien.mp3" autoplay loop></audio> -->
+                    <audio src="media/song-bien.mp3" controls loop>
+                        Trình duyệt của bạn không hỗ trợ thẻ audio.
+                    </audio>
+                </div>
+            </section>
+
+            <section class="section">
+                <span class="eyebrow">Bộ sưu tập</span>
+                <h2>Album ảnh</h2>
+                <div class="gallery">
+                <figure>
+                    <div class="frame"><img src="images/cat-ba.jpg" alt="Vịnh Lan Hạ" /></div>
+                    <figcaption>Vịnh Lan Hạ</figcaption>
+                </figure>
+                <figure>
+                    <div class="frame"><img src="images/do-son.jpg" alt="Đồ Sơn" /></div>
+                    <figcaption>Đồ Sơn</figcaption>
+                </figure>
+                <figure>
+                    <div class="frame"><img src="images/nha-hat-lon.jpg" alt="Nhà hát Lớn" /></div>
+                    <figcaption>Nhà hát Lớn</figcaption>
+                </figure>
+                <figure>
+                    <div class="frame"><img src="images/den-nghe.jpg" alt="Đền Nghè" /></div>
+                    <figcaption>Đền Nghè</figcaption>
+                </figure>
+                <figure>
+                    <div class="frame"><img src="images/cau-tan-vu.jpg" alt="Cầu Tân Vũ" /></div>
+                    <figcaption>Cầu Tân Vũ</figcaption>
+                </figure>
+                <figure>
+                    <div class="frame"><img src="images/bach-long-vi.jpg" alt="Bạch Long Vĩ" /></div>
+                    <figcaption>Bạch Long Vĩ</figcaption>
+                </figure>
+                <figure>
+                    <div class="frame"><img src="images/hoa-phuong.jpg" alt="Phố hoa phượng" /></div>
+                    <figcaption>Phố hoa phượng</figcaption>
+                </figure>
+                <figure>
+                    <div class="frame"><img src="images/banh-da-cua.jpg" alt="Bánh đa cua" /></div>
+                    <figcaption>Bánh đa cua</figcaption>
+                </figure>
+                </div>
+            </section>
+        </article>
+    </div>
+
+    <!-- ===== Bài 3: Layout – FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>Du lịch Hải Phòng</h4>
+                <p>Website giới thiệu điểm đến, ẩm thực và các tour khám phá thành phố Cảng – nơi có biển xanh, đảo đẹp và sắc phượng đỏ rực mỗi mùa hè.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="gioi-thieu.html">Giới thiệu Hải Phòng</a></li>
+                    <li><a href="diem-den.html">Điểm đến nổi bật</a></li>
+                    <li><a href="am-thuc.html">Ẩm thực đặc sản</a></li>
+                    <li><a href="dat-tour.html">Đặt tour</a></li>
+                    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+                    <li><a href="gop-y.html">Góp ý</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <address>
+                    [Địa chỉ của bạn], Hải Phòng<br />
+                    Điện thoại: 0123 456 789<br />
+                    Email: <a href="mailto:email-cua-ban@gmail.com">email-cua-ban@gmail.com</a>
+                </address>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Du lịch Hải Phòng &ndash; Dự án môn Xây dựng trang web (WEB1013) &ndash; Thực hiện: [Họ và tên] &ndash; [MSSV]
+        </div>
+    </footer>
+
+    <!-- Bài 4: Nút lên đầu trang – định vị cố định (position: fixed) -->
+    <a class="back-to-top" href="#top" title="Lên đầu trang">&#8679;</a>
+
+    <!-- Bài 7: JavaScript điều khiển slideshow -->
+    <script src="js/slideshow.js"></script>
+</body>
+</html>
